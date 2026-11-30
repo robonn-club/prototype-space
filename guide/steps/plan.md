@@ -71,6 +71,7 @@ Coming up in Bonn and online, for this step:
 
 ## Go deeper
 
+- [More mistakes, and the beliefs behind them](../mistakes.md#scope)
 - [Tools, organised by the type of system](../../docs/prototyping_resources.md)
 - [Where to look when the lists run out](../../docs/prototyping_resources.md#where-to-look-when-this-list-runs-out)
 - [Bonn's research groups](../../docs/builder_helpers.md#the-research-around-you)

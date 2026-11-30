@@ -31,7 +31,9 @@ robots, [[RoboRacer]] for 1/10-scale racing, and the [[European Robotics League]
 
 ## Start a company
 
-Talk to someone before writing a business plan. It is free: [[enaCom — Uni Bonn Transfer Center]]
+In Germany the order of the first steps decides which grants stay open; read
+[the founder mistakes](../mistakes.md#founding) before registering anything. Then talk to
+someone before writing a business plan. It is free: [[enaCom — Uni Bonn Transfer Center]]
 is the university's own startup office. Grants that take no equity come first, namely
 [[Gründungsstipendium.NRW]] and the [[EXIST-Gründungsstipendium]]. Bonn's hub,
 [[DIGITALHUB.DE#funding]], runs accelerator programmes, and Germany's most active early-stage
@@ -54,6 +56,7 @@ Founding and patent events coming up in Bonn and online:
 
 ## Go deeper
 
+- [Founder mistakes, especially in Germany](../mistakes.md#founding)
 - [Funding in Bonn and NRW](../../docs/nrw_investor_contacts.md)
 - [Certification and compliance](../../docs/certification_resources.md)
 - [Competitions, publishing and events](../../docs/work_exhibit.md)

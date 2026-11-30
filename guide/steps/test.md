@@ -63,6 +63,7 @@ Coming up in Bonn and online, for this step:
 
 ## Go deeper
 
+- [More mistakes, and the beliefs behind them](../mistakes.md#safety)
 - [Spaces in Bonn, and the testing gap](../../docs/bonn_physical_spaces.md#somewhere-to-test-a-robot)
 - [Tools for replaying runs](../../docs/prototyping_resources.md#dashboard-software-prototype)
 - [Datasets to benchmark against](../../docs/datasets.md)

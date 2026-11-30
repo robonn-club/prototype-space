@@ -67,3 +67,10 @@ Pick a date: Maker Faire Ruhr in Dortmund on 13–14 March 2027, or the Nacht de
 on 1 October 2027.
 
 [Every date](steps/show.md#pick-a-date)
+
+## What goes wrong most often?
+
+Chasing features before reliability, names and frames that do not match, and wiring that
+works loose. Founders in Germany add one more: doing the first steps in the wrong order.
+
+[Common mistakes](mistakes.md)

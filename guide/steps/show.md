@@ -76,6 +76,7 @@ organiser's site before planning around it.
 
 ## Go deeper
 
+- [More mistakes, and the beliefs behind them](../mistakes.md#showing)
 - [Competitions, publishing and events](../../docs/work_exhibit.md)
 - [Making it reproducible](../../docs/prototyping_resources.md#making-it-reproducible)
 - [Certifying the project as open](../../docs/certification_resources.md#certifying-the-project-as-open)

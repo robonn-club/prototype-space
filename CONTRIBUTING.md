@@ -128,6 +128,13 @@ because it was checked.
   exactly six sections, `## Plan` to `## Show`, in step order. Each opens with a one-sentence
   summary, which also appears in the table on that step's page. Further sections may follow the
   six, like the drone track's rules. The track order lives in `TRACKS` in `build.py`.
+- **Common mistakes** (`guide/mistakes.md`): front matter `title` and `lede`, a numbered list
+  of the ten that matter most, then one `## Area {#anchor}` per area, each opening with the step
+  where it bites, and the sources last. The steps link to these anchors, so renaming one means
+  updating its step's *Go deeper* list. One bullet per mistake, in the steps' *Traps* style: the
+  mistake in bold (a belief goes in quotes), why it bites, then what to do instead, as an
+  instruction. A mistake needs a source: a study, an official guide or rule, or a competition
+  team's documentation, cited from the directory. A figure in the text must be in that source.
 - **Links between files** use their paths in the repository (`../../docs/datasets.md#slam-and-odometry`,
   `show.md#pick-a-date`), so they work on GitHub too; the build re-points them for the site.
 

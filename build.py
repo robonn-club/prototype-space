@@ -5,8 +5,8 @@ first build in Bonn, standing on a directory of checked resources.
 Two layers of markdown, both edited by hand and reviewed in pull requests:
 
     guide/   the route: six steps, seven tracks (one per kind of machine),
-             the Bonn page, the front page's quick answers, and events.yml,
-             the workshops and events (see events.py)
+             the Bonn page, the common mistakes, the front page's quick
+             answers, and events.yml, the workshops and events (see events.py)
     docs/    the directory: every resource as one line, in one strict shape
              - **[Name](url)** — one sentence on why it matters — `tag` · `tag`
 
@@ -658,6 +658,45 @@ def stage_track(track: Track, steps: list[Step], tracks: list[Track], refs: Refs
     return page_file(meta, f"{head}\n\n{body}\n\n{foot}")
 
 
+def jump_nav(body: str) -> str:
+    """Links to every '## Heading {#id}' on a page, shown under its title."""
+    sections = re.findall(r"^## (.+?)\s*\{#([\w-]+)\}", body, flags=re.M)
+    jump = "".join(f'<a href="#{i}">{esc(t)}</a>' for t, i in sections)
+    return f'<nav class="jump" aria-label="On this page">{jump}</nav>'
+
+
+def stage_mistakes(refs: Refs) -> str:
+    """Common mistakes: one section per area, one bullet per mistake.
+
+    Every section needs an anchor, since the steps and the top ten link to
+    them. Every mistake opens with its name in bold, as the steps' Traps do;
+    the only other bullets allowed are citation rows, for the sources."""
+    path = GUIDE / "mistakes.md"
+    page = "mistakes.md"
+    where = repo_path(path)
+    meta, body = front_matter(path.read_text(encoding="utf-8"), where)
+    for key in ("title", "lede"):
+        if key not in meta:
+            problem(f"{where}: front matter lacks {key!r}")
+    per_area: list[int] = []
+    for line in body.splitlines():
+        if line.startswith("## "):
+            per_area.append(0)
+            if not HEADING.match(line).group("id"):
+                problem(f"{where}: '{line}' needs an anchor, as in '## Power {{#power}}'")
+        elif line.startswith("- **") and per_area:
+            per_area[-1] += 1
+        elif line.startswith("- ") and not ROW.match(line):
+            problem(f"{where}: every mistake opens with its name in bold: '{line[:40]}…'")
+    count, areas = sum(per_area), sum(n > 0 for n in per_area)
+    body = guide_markdown(body, path, page, refs)
+    head = page_head(f"Common mistakes · {count} in {areas} areas", meta.get("title", ""),
+                     esc(meta.get("lede", "")), jump_nav(body))
+    return page_file({"title": meta.get("title", ""), "description": meta.get("lede", ""),
+                      "kind": "guide", "hide": ["navigation"]},
+                     f"{head}\n\n{body}\n\n{improve(path)}")
+
+
 def stage_bonn(refs: Refs, facts_table: dict[str, str], moved: dict[str, str]) -> str:
     path = GUIDE / "bonn.md"
     page = "bonn.md"
@@ -666,10 +705,7 @@ def stage_bonn(refs: Refs, facts_table: dict[str, str], moved: dict[str, str]) -
     body = body.replace("{{ glance }}", f'\n<dl class="glance">{table}</dl>\n')
     body = body.replace("{{ events }}", "\n" + events_list(page, limit=5, recurring=False) + "\n")
     body = guide_markdown(body, path, page, refs)
-    sections = re.findall(r"^## (.+?)\s*\{#([\w-]+)\}", body, flags=re.M)
-    jump = "".join(f'<a href="#{i}">{esc(t)}</a>' for t, i in sections)
-    head = page_head("Bonn", meta["title"], esc(meta["lede"]),
-                     f'<nav class="jump" aria-label="On this page">{jump}</nav>')
+    head = page_head("Bonn", meta["title"], esc(meta["lede"]), jump_nav(body))
     # Old links into the city playbook, which used to live at this address.
     data = f"<span hidden data-moved='{esc(json.dumps(moved))}'></span>"
     return page_file({"title": meta["title"], "description": meta["lede"], "kind": "guide",
@@ -1101,6 +1137,7 @@ def main() -> int:
     pages["steps/index.md"] = stage_steps_index(steps)
     pages["tracks/index.md"] = stage_tracks_index(tracks)
     pages["bonn.md"] = stage_bonn(refs, facts_table, moved)
+    pages["mistakes.md"] = stage_mistakes(refs)
     pages[EVENTS_PAGE] = stage_events()
     for source in SOURCES:
         pages[source.page] = stage_directory(source, refs)

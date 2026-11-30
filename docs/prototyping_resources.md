@@ -190,6 +190,27 @@ remains the first debugging tool, ahead of any of these.*
 
 ---
 
+## Learning from others' mistakes
+
+*Studies and field guides on what goes wrong in real robot builds, and how often.*
+
+- **[ROBUST: 221 bugs in ROS](https://arxiv.org/abs/2404.03629)** — A 2024 study of 221 real bugs in seven ROS systems, finding that over half were general programming mistakes and a third were build and dependency faults. — `free`
+- **[Interaction bugs in ROS](https://arxiv.org/abs/2507.10235)** — A 2025 study of 121 bugs in how ROS components connect, in which mismatched names, namespaces and connections were the most common cause. — `free`
+- **[Misconfigurations in ROS](https://arxiv.org/abs/2407.19292)** — A 2024 taxonomy of configuration mistakes drawn from ROS Answers questions, covering launch files, parameters, names, transforms and calibration. — `free`
+- **[Challenges of robotics simulators](https://arxiv.org/abs/2004.07368)** — A 2020 survey of 82 robotics developers on where simulation falls short, including the gap to reality, unrepeatable runs and resource cost. — `free`
+- **[Robotics questions on Stack Overflow](https://arxiv.org/abs/2410.04304)** — A 2024 analysis of 500 robotics questions, showing that developers most often get stuck on movement, sensor input, actuators, wireless links and coordinates. — `free`
+- **[What happened at the DARPA Robotics Challenge](https://www.cs.cmu.edu/~cga/drc/events)** — A record of the falls and failures at the 2015 finals, concluding that operator errors were the main threat to the robots' performance. — `free`
+- **[Game Manual 0 — rookie mistakes](https://game-manual-0.readthedocs.io/en/stable/docs/rookie-mistakes/index.html)** — The mistakes new FIRST Tech Challenge teams repeat, from attempting every task at once to building without accounting for the forces involved. — `free`
+- **[WPILib wiring best practices](https://docs.wpilib.org/en/stable/docs/hardware/hardware-basics/wiring-best-practices.html)** — How competition robots are wired to survive vibration and shock, including how often connections need to be rechecked. — `free`
+- **[ArduPilot — diagnosing problems with logs](https://ardupilot.org/copter/docs/common-diagnosing-problems-using-logs.html)** — Thresholds for vibration, compass interference, GPS quality and power faults, read from the flight log after a crash. — `free`
+- **[LeRobot imitation learning guide](https://huggingface.co/docs/lerobot/il_robots)** — The official guide to recording demonstrations on a real arm, recommending at least 50 episodes with fixed cameras. — `free`
+- **[LIBERO-Plus](https://arxiv.org/abs/2510.13626)** — A 2025 robustness study of vision-language-action models, in which success rates fell from 95% to below 30% under modest changes of camera viewpoint or starting pose. — `free`
+- **[RoboEval](https://arxiv.org/abs/2311.11183)** — A benchmark of robot programs written by language models, in which invented locations and objects were the leading execution error for most models tested. — `free`
+- **[Sim-to-real quadruped locomotion](https://arxiv.org/abs/1804.10332)** — The 2018 paper that carried a simulated gait onto a real quadruped by modelling the actuators and latency and randomising the physics. — `free`
+- **[Leakage and the reproducibility crisis](https://reproducible.cs.princeton.edu/)** — Tracks published machine-learning results undermined by leakage between training and test data, 648 papers across 30 fields as of 2024-05. — `free`
+
+---
+
 ## Where to look when this list runs out
 
 - **[awesome-ros2](https://github.com/fkromer/awesome-ros2)** — Curated ROS 2 libraries and tools. — `free`

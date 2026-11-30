@@ -69,6 +69,7 @@ nav:
       - tracks/legged.md
       - tracks/sensor.md
       - tracks/software.md
+  - Mistakes: mistakes.md
   - Bonn: bonn.md
   - Events: events/index.md
   - Directory:

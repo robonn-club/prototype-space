@@ -67,6 +67,7 @@ Coming up in Bonn and online, for this step:
 
 ## Go deeper
 
+- [More mistakes, and the beliefs behind them](../mistakes.md#mechanics)
 - [Shops, board houses and fabrication services](../../docs/nrw_hardware_contacts.md)
 - [CAD and circuit-board tools](../../docs/prototyping_resources.md#designing-and-making-the-parts)
 - [Open workshops across NRW](../../docs/nrw_hardware_contacts.md#open-workshops)

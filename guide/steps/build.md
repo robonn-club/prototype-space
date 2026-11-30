@@ -58,6 +58,7 @@ Coming up in Bonn and online, for this step:
 
 ## Go deeper
 
+- [More mistakes, and the beliefs behind them](../mistakes.md#power)
 - [Tools for seeing what a robot is doing](../../docs/prototyping_resources.md#dashboard-software-prototype)
 - [Boards, sensors and debugging tools](../../docs/prototyping_resources.md#sensor-rig-data-collection)
 - [Open workshops across NRW](../../docs/nrw_hardware_contacts.md#open-workshops)

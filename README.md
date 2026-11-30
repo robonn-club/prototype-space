@@ -16,6 +16,9 @@ resources, each with one sentence on why it matters.
 - **[Seven tracks](guide/tracks/)**, one per kind of machine: mobile robot, robot arm, field robot,
   drone, legged robot, sensor rig and software prototype. Each walks the six steps with the kits,
   software and places for that machine.
+- **[Common mistakes](guide/mistakes.md)**: the mistakes and wrong beliefs that cost robot builds
+  and young robotics companies the most time, from scope to founding in Germany, ranked by
+  studies of real bugs, developer surveys and competition teams' guides.
 - **[Building in Bonn](guide/bonn.md)**: where to make, work, test and buy, who to ask, and where
   money comes from, including what the city does not have.
 - **[Quick answers](guide/answers.md)**: the questions everyone asks first, shown on the front page.

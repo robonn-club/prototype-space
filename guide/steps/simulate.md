@@ -62,6 +62,7 @@ Coming up in Bonn and online, for this step:
 
 ## Go deeper
 
+- [More mistakes, and the beliefs behind them](../mistakes.md#simulation)
 - [Every simulator, compared](../../docs/prototyping_resources.md#simulation-only)
 - [AI that writes the code](../../docs/generative_ai_agents.md#ai-that-assists-development)
 - [Datasets to test against](../../docs/datasets.md)

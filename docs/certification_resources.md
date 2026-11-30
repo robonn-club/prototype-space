@@ -58,6 +58,26 @@ why the `AGPL-3.0` tag on Ultralytics YOLO in
 
 ---
 
+## Patents and university inventions
+
+*Europe grants patents only for what was not public before filing, an inventor's own video, talk or
+thesis included.*
+
+- **[EU IP Helpdesk — patent grace period](https://intellectual-property-helpdesk.ec.europa.eu/news-events/news/epo-survey-strict-novelty-requirements-might-hinder-valuable-innovations-2022-07-13_en)** — Reports the EPO's survey on Europe's lack of a grace period, under which disclosure before filing destroys novelty. — `free` · `eu`
+- **[Gebrauchsmustergesetz § 3](https://www.gesetze-im-internet.de/gebrmg/__3.html)** — Gives a German utility model a six-month grace period for disclosures based on the applicant's own work, which a patent lacks. — `free` · `germany`
+- **[Arbeitnehmererfindungsgesetz § 42](https://www.gesetze-im-internet.de/arbnerfg/__42.html)** — Sets the rules for inventions by people employed at a university, including notice to the university, as a rule two months before publication. — `free` · `germany`
+
+---
+
+## Registering before the first sale
+
+*German registers that must be in place before a product is sold, separate from CE marking.*
+
+- **[stiftung ear — WEEE registration](https://www.stiftung-ear.de/anleitungen/weee-registrierung-beantragen/)** — The German register for electrical equipment and batteries; devices may be placed on the market only once the registration notice has been issued. — `required` · `germany`
+- **[LUCID packaging register](https://www.verpackungsregister.org/)** — The register in which anyone selling packaged goods in Germany must be listed. — `required` · `germany`
+
+---
+
 ## Certifying the project as open
 
 - **[OSHWA certification](https://certification.oshwa.org/)** — Certifies that a hardware project meets the community definition of open source, and gives it a unique ID. — `free` · `voluntary`

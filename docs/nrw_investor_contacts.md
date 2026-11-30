@@ -22,6 +22,17 @@ before relying on anything here.
 
 ---
 
+## Rules to know before founding
+
+*The order of the first steps decides which grants remain open and who is liable for what.*
+
+- **[Bitkom Startup Report 2025](https://www.bitkom.org/sites/main/files/2025-09/bitkom-studienbericht-startup-report-2025-1.pdf)** — A survey of 152 German tech startups naming bureaucracy (63 per cent), sales (61 per cent) and raising capital (52 per cent) as their largest challenges. — `free` · `germany`
+- **[Gründerplattform — GbR](https://gruenderplattform.de/rechtsformen/gbr-gruenden)** — Explains that a GbR can arise unintentionally, by handshake, with its partners liable with their private assets. — `free` · `germany`
+- **[Gründerplattform — vesting](https://gruenderplattform.de/startup-gruenden/vesting)** — Explains founder vesting and leaver clauses, for which four years with a one-year cliff are the usual terms. — `free` · `germany`
+- **[IHK Köln — managing directors and social insurance](https://www.ihk.de/koeln/hauptnavigation/recht-steuern/sozialversicherungspflicht-des-gmbh-gf-merkblatt--5155806)** — Sets out when a shareholder who manages a GmbH counts as an employee for social insurance, and the status determination that decides it. — `free advice` · `köln`
+
+---
+
 ## Money without giving up equity
 
 *Grants and stipends, and in practice the first funding a student founder receives.*
