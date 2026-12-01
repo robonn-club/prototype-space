@@ -213,7 +213,7 @@ remains the first debugging tool, ahead of any of these.*
 
 ## Where to look when this list runs out
 
-- **[awesome-ros2](https://github.com/fkromer/awesome-ros2)** — Curated ROS 2 libraries and tools. — `free`
+- **[ROS Index](https://index.ros.org/)** — The official entry point for searching ROS 2 packages and repositories, listed by distribution. — `free`
 - **[awesome-robotics-projects](https://github.com/mjyc/awesome-robotics-projects)** — Affordable and lesser-known robotics projects. — `free`
 - **[awesome-open-hardware](https://github.com/delftopenhardware/awesome-open-hardware)** — Open hardware projects, tools and communities. — `free`
 - **[awesome-weekly-robotics](https://github.com/msadowski/awesome-weekly-robotics)** — Projects from the Weekly Robotics newsletter. — `free`
