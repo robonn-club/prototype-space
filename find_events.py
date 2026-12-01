@@ -40,6 +40,9 @@ EVENTS = ROOT / "guide" / "events.yml"
 SEEN = ROOT / "guide" / "events-seen.yml"
 BERLIN = ZoneInfo("Europe/Berlin")
 AGENT = "Mozilla/5.0 (X11; Linux x86_64) prototype-space-event-finder (+https://github.com/robonn-club/prototype-space)"
+# Seconds between two requests to one host: uni-bonn.de's robots.txt asks for a crawl delay of 1.
+PAUSE = 1.5
+_last_request: dict[str, float] = {}
 
 # Places in and around Bonn: an event elsewhere is not proposed (fairs further
 # afield are added by hand, on step 6's terms).
@@ -104,7 +107,12 @@ STOPWORDS = {"the", "a", "an", "of", "to", "and", "for", "in", "on", "with", "yo
 
 def fetch(url: str) -> str:
     request = urllib.request.Request(url, headers={"User-Agent": AGENT, "Accept-Language": "en,de;q=0.8"})
+    host = urlsplit(url).netloc
     for attempt in range(3):
+        wait = _last_request.get(host, -PAUSE) + PAUSE - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+        _last_request[host] = time.monotonic()
         try:
             with urllib.request.urlopen(request, timeout=40) as response:
                 return response.read().decode("utf-8", errors="replace")
@@ -288,7 +296,9 @@ def read_digitalhub(page: str, base: str, organiser: str, source: str) -> list[F
         title = re.search(r'textblock bold">(.*?)</div>', chunk, re.S)
         sub = re.search(r'textblock">(.*?)</div>', chunk, re.S)
         values = [text_of(v) for v in re.findall(r'textblock center bold">(.*?)</div>', chunk, re.S)]
-        link = re.search(r'href="(/en/eventkalender-intern/[^"#?]+)"', chunk)
+        # Since November 2026 a card's button goes to the ticket shop instead of the event page.
+        link = (re.search(r'href="(/en/eventkalender-intern/[^"#?]+)"', chunk)
+                or re.search(r'href="(https?://[^"#]+)"', chunk))
         stamps = [v for v in values if re.fullmatch(r"\d{1,2}\.\d{1,2}\.\d{4} \d{1,2}:\d{2}", v)]
         if not (title and link and stamps):
             continue

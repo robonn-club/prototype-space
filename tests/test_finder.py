@@ -124,6 +124,26 @@ class Reading(unittest.TestCase):
         self.assertEqual(items[0].start.strftime("%Y-%m-%d %H:%M"), "2026-11-18 17:00")
         self.assertIn("CITYHUB", items[0].location)
 
+    def test_digitalhub_cards_that_link_the_ticket_shop(self):
+        # November 2026: "TOP Events" cards (no dates) first, then dated cards whose button
+        # goes to the ticket shop rather than the event page.
+        page = """
+<div class="div-block-448 klein60"><div class="textblock bold mittig">Startup X Community Breakfast</div>
+<div class="textblock mittigs">Bei unserem monatlichen Startup X Community Breakfast laden wir zum Netzwerken ein.</div></div>
+<div class="div-block-464"><div class="event-intern-date"><div class="textblock center bold mittig">Jeden ersten Mittwoch im Monat!</div></div></div>
+<div class="div-block-449"><a href="https://digitaler-hub-region-bonn-ag-fzrg.vivenushop.com/section/startup-breakfast-xq8j">Event ansehen</a></div>
+<div class="div-block-448"><div class="textblock bold">Startup X Community Breakfast</div>
+<div class="textblock">Bei unserem monatlichen Startup X Community Breakfast laden wir zum Netzwerken ein.</div></div>
+<div class="div-block-464"><div class="event-intern-date"><div class="textblock center bold">2.12.2026 9:30</div></div>
+<div class="event-intern-date"><div class="textblock center bold">2.12.2026 10:30</div></div>
+<div class="event-intern-date"><div class="textblock center bold">CITYHUB</div></div></div>
+<div class="div-block-449"><a href="https://digitaler-hub-region-bonn-ag-fzrg.vivenushop.com/section/startup-breakfast-xq8j">Event ansehen</a></div>
+"""
+        items = fe.read_digitalhub(page, "https://www.digitalhub.de/en/events/eventkalender-intern", "DH", "DH")
+        self.assertEqual(len(items), 1)                                   # the undated TOP card is skipped
+        self.assertEqual(items[0].url, "https://digitaler-hub-region-bonn-ag-fzrg.vivenushop.com/section/startup-breakfast-xq8j")
+        self.assertEqual(items[0].start.strftime("%Y-%m-%d %H:%M"), "2026-12-02 09:30")
+
     def test_shouting_titles_are_tidied(self):
         self.assertEqual(fe.tidy("FEMALE FOUNDERS VENTURE SUMMIT 2027"), "Female Founders Venture Summit 2027")
         self.assertEqual(fe.tidy("KI Meetup"), "KI Meetup")
@@ -221,6 +241,31 @@ class Writing(unittest.TestCase):
             listings, _, problems = ev.load(path, day)
         self.assertEqual(problems, [])
         self.assertIn("A test", [e["title"] for e in listings])
+
+
+class Fetching(unittest.TestCase):
+    def test_one_host_gets_a_pause_between_requests(self):
+        from unittest import mock
+        clock, slept = [100.0], []
+
+        def sleep(seconds):
+            slept.append(round(seconds, 2))
+            clock[0] += seconds
+
+        class Response:
+            def __enter__(self): return self
+            def __exit__(self, *exc): return False
+            def read(self): return b"ok"
+
+        fe._last_request.clear()
+        with mock.patch.object(fe.time, "monotonic", lambda: clock[0]), \
+                mock.patch.object(fe.time, "sleep", sleep), \
+                mock.patch.object(fe.urllib.request, "urlopen", lambda *a, **k: Response()):
+            fe.fetch("https://www.uni-bonn.de/a")
+            fe.fetch("https://www.uni-bonn.de/b")        # same host: waits
+            fe.fetch("https://www.h-brs.de/c")           # another host: does not
+        fe._last_request.clear()
+        self.assertEqual(slept, [fe.PAUSE])
 
 
 if __name__ == "__main__":

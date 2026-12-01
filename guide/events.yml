@@ -20,139 +20,54 @@ events:
 
   # --- dated events, in Bonn, Sankt Augustin and online ----------------------
 
-  - title: Impact Pitch Night 2026
-    organiser: Start-up-Manufaktur (H-BRS), enaCom and DIGITALHUB.DE
+  - title: "Ideas Competition 2026: the final"
+    organiser: Transfer Center enaCom, Uni Bonn
     topics: [founding]
     format: pitch night
     region: bonn
-    date: 2026-11-03
-    time: "17:00–20:00"
-    place: DIGITALHUB.DE CITYHUB, Bonn (at the main station)
-    cost: Free
-    who: Anyone interested
-    language: not stated (page in German)
-    register: https://www.eventbrite.de/e/impact-pitch-night-2026-changemakers-on-stage-tickets-1999370777818
-    source: https://www.h-brs.de/de/gruenden/termin/impact-pitch-26
-    checked: 2026-10-20
-    summary: Five teams from the region pitch social and environmental start-up ideas to a jury and the audience.
-
-  - title: "Founders Talk: founding as a career path"
-    organiser: Start-up-Manufaktur, Hochschule Bonn-Rhein-Sieg
-    topics: [founding]
-    format: talk
-    region: bonn
-    date: 2026-11-04
-    time: "11:00–12:00"
-    place: H-BRS campus library, Sankt Augustin (Flex room)
-    cost: not stated
-    who: not stated
-    language: German
-    register: No registration needed
-    source: https://www.h-brs.de/de/gruenden/termin/founders-talk
-    checked: 2026-11-03
-    summary: Two founders, one with a start-up from an H-BRS research project, on what founding really looks like.
-
-  - title: "Tutorial: AI agents for scientific discovery"
-    organiser: Lamarr Institute
-    topics: [ai, software]
-    format: workshop
-    region: bonn
-    date: 2026-11-05
-    end: 2026-11-06
-    time: "14:00–17:00 on both days"
-    place: Institute of Computer Science, University of Bonn, and online
-    cost: not stated
-    who: Students and researchers at all levels
-    language: not stated (page in English)
-    register: https://events.lamarr-institute.org/event/501/
-    source: https://events.lamarr-institute.org/event/501/
-    checked: 2026-11-03
-    summary: Two hands-on afternoons building an AI agent that runs drug-discovery software through an LLM and MCP.
-    note: Bring a laptop that can run a small local LLM (under 4 GB, in LM Studio), or use a computer science department login.
-
-  - title: Ideas Competition 2026
-    organiser: Transfer Center enaCom, Uni Bonn
-    topics: [founding]
-    format: competition
-    region: bonn
     date: 2026-12-01
-    deadline: 2026-11-08
-    time: Final on 1 December; submit an idea sketch by 8 November
-    place: Online submission; final at the university's Rektorat, Bonn
-    cost: Free
-    who: Members of Uni Bonn (students, doctoral researchers, staff, alumni up to 3 years); a team needs one member
-    language: German or English
-    register: https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/anmeldungen/anmeldung-ideenwettbewerb_2026
-    source: https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/ideenwettbewerb-der-uni-bonn-2026
-    checked: 2026-10-10
-    summary: Submit a short idea sketch; the best ideas win up to €5,000 and pitch at the final.
+    time: "From 17:00; reception from about 19:00"
+    place: Rektorat of the University of Bonn (atrium)
+    cost: not stated
+    who: Open to everyone; registration requested
+    language: not stated (page in German)
+    register: https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/anmeldungen/wintersemester-2026/anmeldung-finale-ideenwettbewerb_26
+    source: https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/finale-preisverleihung-ideenwettbewerb-2026
+    more: https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/ideenwettbewerb-der-uni-bonn-2026
+    checked: 2026-11-30
+    summary: The university's best start-up ideas pitch for €7,000 in prizes, then a reception for networking.
 
-  - title: Green Bonn Hackathon 2026
-    organiser: Transfer Center enaCom, Start-up-Manufaktur and Stadtwerke Bonn
-    topics: [software, founding]
-    format: hackathon
+  - title: "AI People @ Uni Bonn: community kick-off"
+    organiser: Transfer Center enaCom, Uni Bonn
+    topics: [ai, founding]
+    format: meetup
     region: bonn
-    date: 2026-11-16
-    end: 2026-11-22
-    deadline: 2026-10-29
-    time: Kick-off Monday 16 November, 16:00; work phase online, with desks at the hub
-    place: DIGITALHUB.DE CITYHUB, Bonn, and online
-    cost: Free
-    who: Open to everyone; teams of up to 5, or apply alone and be matched
-    language: German
-    register: https://www.eventbrite.de/e/green-bonn-hackathon-2026-tickets-2001168199956
-    source: https://www.h-brs.de/de/gruenden/termin/greenbonn-26
-    checked: 2026-11-03
-    summary: Build a digital prototype that makes Stadtwerke Bonn's environmental data usable; prizes of €1,500, €1,000 and €500.
-    note: Places are limited; apply with a short motivation and wait for a confirmed place.
+    date: 2026-12-08
+    time: "15:00–17:00"
+    place: Transfer Center enaCom, Bonn (foyer)
+    cost: not stated
+    who: Students, researchers and anyone interested in AI
+    language: English
+    register: https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/anmeldungen/wintersemester-2026/registration-ai-people-at-uni-bonn
+    source: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/ai-people-uni-bonn
+    checked: 2026-11-30
+    summary: The first meeting of a new AI community at the university, open to every discipline; its name and plans are still open.
 
-  - title: "Starting a business in Germany: a guide for non-EU nationals"
+  - title: "Start-up financing: understanding your options"
     organiser: Transfer Center enaCom, Uni Bonn
     topics: [founding]
     format: talk
     region: online
-    date: 2026-11-17
-    time: "17:00–18:00"
+    date: 2026-12-15
+    time: "11:00–12:30"
     place: Online
     cost: not stated
-    who: Students from outside the EU
+    who: Students, researchers and anyone interested
     language: English
-    register: https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/anmeldungen/wintersemester-2026/registration_non-eu-nationals_11_26
-    source: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/starting-a-business-in-germany-a-guide-for-non-eu-nationals-1
-    checked: 2026-11-03
-    summary: What a non-EU student needs to know before and while working self-employed or founding in Germany.
-
-  - title: KI Meetup
-    organiser: DIGITALHUB.DE
-    topics: [ai, founding]
-    format: meetup
-    region: bonn
-    date: 2026-11-18
-    time: "17:00–19:00"
-    place: DIGITALHUB.DE CITYHUB, Bonn (at the main station)
-    cost: From €7
-    who: Anyone interested
-    language: German
-    register: https://digitaler-hub-region-bonn-ag-fzrg.vivenushop.com/event/ki-meetup-n5d4ni
-    source: https://www.digitalhub.de/en/eventkalender-intern/ki-meetup-3
-    checked: 2026-10-10
-    summary: A keynote and three or four AI start-up pitches, then networking over pizza.
-
-  - title: Female Founders Meetup
-    organiser: Transfer Center enaCom, Uni Bonn
-    topics: [founding]
-    format: meetup
-    region: bonn
-    date: 2026-11-24
-    time: "10:30–13:00"
-    place: DIGITALHUB.DE CITYHUB, Bonn (at the main station)
-    cost: not stated (the page mentions a free breakfast)
-    who: Women interested in founding
-    language: not stated (page in German)
-    register: https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/anmeldungen/wintersemester-2026/anmeldung-female_founders_meetup_nov
-    source: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/female-founders-meetup-1
-    checked: 2026-10-10
-    summary: A relaxed breakfast for women from different fields who are founding or thinking about it.
+    register: https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/anmeldungen/wintersemester-2026/registration-start-up_financing_12_26
+    source: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/start-up-financing-understanding-your-financing-options-12-26
+    checked: 2026-11-30
+    summary: From self-funding to grants and investors, how a start-up idea gets paid for.
 
   - title: KI Stammtisch Bonn (AI meetup)
     organiser: KI Summit Bonn (meetup group)
@@ -226,14 +141,14 @@ events:
     format: open house
     region: bonn
     recurring: Usually once a week, 18:00–21:00, on a day that varies
-    next: [2026-11-03, 2026-11-10, 2026-11-24]
+    next: [2026-12-01, 2026-12-08]
     place: MakerSpace Bonn
     cost: Free tour
     who: Anyone interested, guests and members
     language: not stated (site in German)
     register: No registration needed; check the calendar on the day
     source: https://www.makerspacebonn.de/index.php/der-verein/uns-kennenlernen
-    checked: 2026-11-03
+    checked: 2026-11-30
     summary: A free tour of the 3D printers, laser cutters, CNC and metal shop, and the way in to membership.
 
   - title: Offener Burgabend (open evening)
@@ -458,7 +373,8 @@ sources:
   - name: Lamarr Institute
     url: https://lamarr-institute.org/current/events/
     note: AI events; most are for researchers, some meetups are open to students
-    calendar: https://events.lamarr-institute.org/export/categ/11.ics?from=today
+    # No `calendar`: events.lamarr-institute.org's robots.txt disallows /export/ (read 2026-12-01),
+    # so the finder does not read it. Look by hand, or ask Lamarr whether the finder may.
   - name: DIGITALHUB.DE
     url: https://www.digitalhub.de/en/events/eventkalender-intern
     note: meetups and pitch nights at the main station
