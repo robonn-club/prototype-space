@@ -249,6 +249,40 @@ Sunday workflow stops, re-enable it under *Actions*.
 
 ---
 
+## Building and checking the site
+
+```bash
+pip install -r requirements.txt
+python3 build.py --serve                # stage guide + directory, then start a live preview
+```
+
+For a full check, as the deploy workflow runs it:
+
+```bash
+python3 build.py && mkdocs build --strict && python3 build.py --check
+```
+
+`build.py` stages both layers into `_build/docs`, generates the front page, the overviews and the
+search view, and fails on a broken citation, a malformed guide file or a page missing from the nav.
+`mkdocs build --strict` fails on a broken link or anchor in the markdown. `build.py --check` then
+crawls the built site and fails on any internal link or anchor that does not resolve.
+
+The events list keeps itself current: every build hides events that have ended (compared with
+today in Bonn), and the deploy workflow rebuilds every night. Every Sunday, `find_events.py` reads
+the organisers' own calendars and opens a pull request with the new events for someone to review
+and merge, and an hour later a workflow opens an issue with what to delete, recheck or fill in.
+Run them yourself with `python3 find_events.py` (shows what it would propose) and
+`python3 build.py --events`, and their rules with `python3 -m unittest discover tests`. See
+[Adding an event](#adding-an-event).
+
+To check that visitors can still find their next step, run the journey tests against a local copy
+(needs `pip install playwright && playwright install chromium`):
+
+```bash
+python3 -m http.server 8000 --directory _build/site &
+python3 tests/journeys.py http://localhost:8000/
+```
+
 ## Before opening a pull request
 
 - [ ] Every new link returns 200.
@@ -257,7 +291,7 @@ Sunday workflow stops, re-enable it under *Actions*.
 - [ ] Guide text: things are cited with `[[Name]]`, and facts that change carry a checked date.
 - [ ] No personal data of any kind.
 - [ ] `python3 build.py && mkdocs build --strict && python3 build.py --check` passes.
-- [ ] For a change to the steps, tracks or front page: `tests/journeys.py` passes (see README).
+- [ ] For a change to the steps, tracks or front page: `tests/journeys.py` passes (see [Building and checking the site](#building-and-checking-the-site)).
 
 ## Licensing of contributions
 

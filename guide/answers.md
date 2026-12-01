@@ -14,8 +14,8 @@ evening first; every machine needs an induction.
 
 ## Where do I buy parts?
 
-Online: [[BerryBase]] and [[reichelt elektronik]] for most things, [[Mouser]] when a part number
-must match. Shops in Germany usually deliver within a few working days.
+Order online: [[BerryBase]] and [[reichelt elektronik]] for most things, [[Mouser]] when a part
+number must match. Shops in Germany usually deliver within a few working days.
 
 [Choosing and ordering parts](steps/parts.md)
 
@@ -42,22 +42,22 @@ field or walking robot.
 
 ## Is there money for parts?
 
-Rarely, at this stage. Registered student groups get rooms and event funding through the AStA,
-and startup grants come later.
+Rarely, at this stage. The AStA gives registered student groups rooms and event funding; startup
+grants come later.
 
 [Money in Bonn](bonn.md#money)
 
 ## Can I fly a drone in Bonn?
 
-Outdoors only with insurance, after registering with the LBA if it weighs over 249 g or has a
-camera, and outside the city's many no-fly zones. Start indoors.
+Outdoors you need insurance, an LBA registration if it weighs over 249 g or has a camera, and a
+spot outside the city's many no-fly zones. Start indoors.
 
 [The drone rules](tracks/drone.md#before-you-fly)
 
 ## Where can I learn AI, robotics or founding skills?
 
-Workshops, meetups and hackathons from enaCom, H-BRS, the Lamarr Institute, DIGITALHUB.DE and
-MakerSpace Bonn, each checked against the organiser's page.
+At the workshops, meetups and hackathons of enaCom, H-BRS, the Lamarr Institute, DIGITALHUB.DE and
+MakerSpace Bonn. Each listing is checked against the organiser's page.
 
 [Workshops and events](events/index.md)
 
@@ -70,7 +70,7 @@ on 1 October 2027.
 
 ## What goes wrong most often?
 
-Chasing features before reliability, names and frames that do not match, and wiring that
-works loose. Founders in Germany add one more: doing the first steps in the wrong order.
+Builders chase features before reliability, mismatch names and frames, and leave wiring that
+works loose. Founders in Germany add one more: they take the first steps in the wrong order.
 
 [Common mistakes](mistakes.md)

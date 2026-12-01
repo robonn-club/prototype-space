@@ -6,8 +6,7 @@ by purpose; every entry is tagged with what it provides and where it is based.
 Bonn is better placed for this than is widely recognised: Germany's most active early-stage
 investor was founded here, and the university operates its own transfer centre.
 
-Programme terms, deadlines and eligibility change frequently. Official pages should be consulted
-before relying on anything here.
+Programme terms, deadlines and eligibility change often, and the official pages govern.
 
 ---
 

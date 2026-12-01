@@ -26,7 +26,7 @@ One new behaviour on a walking kit, not a robot designed from scratch.
 
 Tune or train the gait in [[MuJoCo]] or [[Isaac Lab]] before it touches the floor.
 
-- Check whether your kit publishes a simulation model, and start from theirs.
+- Check whether your kit publishes a simulation model, and start from it.
 - The gap between simulation and reality is the whole problem on this track: vary friction, mass
   and motor strength in simulation so the gait survives the difference.
 
@@ -47,14 +47,14 @@ Hang the robot up before the first power-on. Legs thrash when a calibration is w
 
 - Suspend it so the feet clear the floor, and test each joint's direction and limits one at a
   time.
-- Record joint commands and positions from the start; falls are only explainable from the log.
+- Record joint commands and positions from the start; only the log explains a fall.
 
 ## Test
 
 Test on the real surface with a spotter's hand ready, and count completed courses rather than
 steps.
 
-- Start each run from the same pose and battery level, or runs cannot be compared.
+- Start each run from the same pose and battery level, or you cannot compare runs.
 
 ## Show
 

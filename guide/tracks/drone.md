@@ -21,7 +21,7 @@ notice: >-
 
 Plan the first build small and indoors: a drone under 250 grams, in a closed room.
 
-- Below 250 grams and without a camera, no operator registration is needed, and a crash costs
+- Below 250 grams and without a camera, you need no operator registration, and a crash costs
   little. Read [the rules](#before-you-fly) before planning anything outdoors.
 - Define the mission as waypoints (take off, fly a square, land) so it can be flown in
   simulation first.
@@ -54,7 +54,7 @@ Bench-test with the propellers off. Always.
 
 Fly indoors first, in a closed room over a soft floor, with nobody inside the flight area.
 
-- Outdoors only once the [rules below](#before-you-fly) are met, and only after checking the
+- Fly outdoors only once you meet the [rules below](#before-you-fly), and check the
   [[dipul map tool]] before every flight.
 - Count completed missions that land on the pad, not take-offs.
 

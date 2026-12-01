@@ -31,17 +31,17 @@ battery. Testing is a loop: run, record, find the most common failure, fix it, r
 
 ## Where to test in Bonn
 
-No venue in Bonn rents out space for driving or flying robots, so testing is improvised:
+No venue in Bonn rents out space for driving or flying robots, so you improvise:
 
-- **A seminar room** booked through the [[AStA — student groups|AStA]], which registered student
-  groups can do, with floor enough for a mobile base.
+- **A seminar room**, which registered student groups can book through the
+  [[AStA — student groups|AStA]], with floor enough for a mobile base.
 - **The [[MakerSpace Bonn e.V.|MakerSpace]] floor**, where running machines is expected.
 - **Campus corridors and courtyards** outside teaching hours. Ask the building's caretaker
   first.
 - **Real crop rows** at [[Campus Klein-Altendorf]], the university's outdoor laboratory,
   reached through the research groups that work there.
-- **Anything that flies**: indoors first, and outdoors only once
-  [the drone rules](../tracks/drone.md#before-you-fly) are met.
+- **Anything that flies**: indoors first, and outdoors only once you meet
+  [the drone rules](../tracks/drone.md#before-you-fly).
 
 ## For your track
 

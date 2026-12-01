@@ -34,13 +34,13 @@ Build against recorded or public data first: [[PhenoBench]] for crops, [[KITTI]]
 No parts, only tools: [[Streamlit]] or [[Gradio]] for the interface, [[Rerun]] or [[Foxglove]]
 for robot data.
 
-- [[v0]] or [[bolt.new]] when a clickable front end is needed quickly.
+- [[v0]] or [[bolt.new]] when you need a clickable front end quickly.
 
 ## Build
 
 Make it run from one command, then put it online.
 
-- AI coding tools shorten this step considerably: [[Claude Code]], [[Cline]] or [[Aider]].
+- AI coding tools shorten this step: [[Claude Code]], [[Cline]] or [[Aider]].
 - Freeze the environment with [[Docker]], so the demo still runs next month.
 
 ## Test

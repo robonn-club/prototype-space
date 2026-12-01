@@ -15,8 +15,8 @@ why. The cure is order. Connect one subsystem at a time, and test each before ad
 
 ## Do this
 
-1. **Power first.** Measure every voltage with a multimeter before anything that computes is
-   connected. Put a fuse and an off switch you can reach between the battery and everything
+1. **Power first.** Measure every voltage with a multimeter before you connect anything that
+   computes. Put a fuse and an off switch you can reach between the battery and everything
    else.
 2. **Then one subsystem at a time.** The computer boots; one sensor reads; one motor turns;
    then the next. Test each with the smallest possible script before connecting another.

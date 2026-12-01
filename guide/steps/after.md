@@ -7,7 +7,7 @@ goal: Decide what the first build becomes next.
 done: You know which path you are on, and who to talk to first.
 ---
 
-A credible first build opens five doors, and most people go through more than one.
+A credible first build opens five doors, and you can go through more than one.
 
 ## Build version two
 
@@ -17,8 +17,8 @@ uncut, rebuildable.
 
 ## Turn it into a thesis or research
 
-Bonn's groups work on exactly these problems, and a working build is the best possible
-introduction: [[Autonomous Intelligent Systems]], [[Photogrammetry and Robotics]], [[PhenoRob]],
+Bonn's groups work on these problems, and a working build is a good way to introduce
+yourself: [[Autonomous Intelligent Systems]], [[Photogrammetry and Robotics]], [[PhenoRob]],
 the [[Lamarr Institute]] and [[Fraunhofer IAIS]]. The [[Institute of Computer Science]] is the
 route to theses and open positions.
 
@@ -32,9 +32,9 @@ robots, [[RoboRacer]] for 1/10-scale racing, and the [[European Robotics League]
 ## Start a company
 
 In Germany the order of the first steps decides which grants stay open; read
-[the founder mistakes](../mistakes.md#founding) before registering anything. Then talk to
-someone before writing a business plan. It is free: [[enaCom — Uni Bonn Transfer Center]]
-is the university's own startup office. Grants that take no equity come first, namely
+[the founder mistakes](../mistakes.md#founding) before registering anything. Then, before you write a
+business plan, talk to [[enaCom — Uni Bonn Transfer Center]], the university's own startup
+office; its advice is free. Apply first for grants that take no equity:
 [[Gründungsstipendium.NRW]] and the [[EXIST-Gründungsstipendium]]. Bonn's hub,
 [[DIGITALHUB.DE#funding]], runs accelerator programmes, and Germany's most active early-stage
 investor, [[High-Tech Gründerfonds]], is headquartered in the city.

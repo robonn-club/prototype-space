@@ -54,7 +54,7 @@ check. That takes three things: proof, a repository, and an audience.
 
 Fairs and competitions to build towards. Each links to its listing among the
 [workshops and events](../events/index.md), which says when the date was checked; confirm on the
-organiser's site before planning around it.
+organiser's site before you plan around it.
 
 {{ dates }}
 

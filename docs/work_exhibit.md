@@ -3,7 +3,7 @@
 Competitions provide deadlines, publishing provides feedback, and events provide an audience.
 Each is a route out of the workshop for finished work.
 
-Dates checked 2026-09. Each event's own site should be consulted before planning around it.
+Dates checked 2026-09; each event's own site governs.
 
 ---
 

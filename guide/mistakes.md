@@ -80,7 +80,7 @@ Bites in [step 3, Parts](steps/parts.md) and [step 4, Build](steps/build.md).
   connection after the first runs, recheck screws every few sessions, and use threadlocker on
   metal threads.
 - **Adding joints you do not need.** Every extra axis is another motor, another cable and another
-  thing to fail. Competition guides favour simple designs for exactly this reason: use the fewest
+  thing to fail. Competition guides favour simple designs for this reason: use the fewest
   moving parts the demo allows.
 - **Reading a servo's torque as usable torque.** The number on the box is usually stall torque:
   the load at which the servo stops and heats up. Plan on using about a third of it, and check
@@ -228,8 +228,8 @@ Bites in [step 5, Test](steps/test.md), at the first motion after every change.
   [[What happened at the DARPA Robotics Challenge|the biggest threat to the robots' performance]],
   often under time pressure. Write the start-up as a checklist and read it aloud before every
   power-on: stop within reach, battery checked, area clear, camera running.
-- **"The stop button in the app is enough."** A software stop needs the software to work, and that
-  is exactly when you need the stop. Fit a hardware switch that cuts motor power, within reach of
+- **"The stop button in the app is enough."** A software stop works only while the software does,
+  and failing software is when you need the stop most. Fit a hardware switch that cuts motor power, within reach of
   whoever runs the test.
 - **Standing within the arm's reach on the first run.** One flipped sign in one joint sends the
   arm the other way at full speed. Limit speed and torque for new code, and stand outside its

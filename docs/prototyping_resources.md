@@ -5,8 +5,8 @@ plus the cost of starting.
 
 `cost` is the outlay required before a resource becomes useful.
 
-Costs are order-of-magnitude estimates. Each project's own bill of materials should be consulted
-before budgeting.
+Costs are order-of-magnitude estimates; for a budget, each project's own bill of materials
+governs.
 
 ---
 

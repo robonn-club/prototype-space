@@ -22,8 +22,7 @@ that shows the idea is real. Everything else waits for version two.
    in the frame, what happens, and how someone watching knows it worked. Every later step aims
    at this shot.
 3. **List what it will not do.** Outdoors, in the rain, faster than walking pace, with nobody
-   nearby? Rule out everything the demo does not need. That list is what keeps the project
-   finishable.
+   nearby? Rule out everything the demo does not need. That list keeps the project finishable.
 4. **Pick a track.** Choose the kind of machine closest to the demo, from the table below. The
    track sets the software, the parts and the budget for every step that follows. When two
    tracks fit, take the cheaper one.

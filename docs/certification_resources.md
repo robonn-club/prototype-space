@@ -4,8 +4,7 @@ The rules that apply to a finished product, and how to certify that a project is
 
 Almost none of this applies during prototyping. These obligations attach when a product is
 **placed on the market** — sold, or made available to others — not when a robot is demonstrated at
-a hackathon. Rules and dates change; official pages should be consulted before relying on anything
-here.
+a hackathon. Rules and dates change, and the official pages govern.
 
 ---
 

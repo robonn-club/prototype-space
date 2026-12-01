@@ -1,7 +1,7 @@
 # Space in Bonn
 
 Space to meet, space to build, and space to run a robot on the floor. Opening hours and booking
-rules change; official pages should be checked before travelling.
+rules change, and the official pages govern.
 
 ---
 

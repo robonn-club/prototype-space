@@ -4,8 +4,8 @@ Access to machines and parts, nearest first: **Bonn** is reachable the same day,
 **NRW** is a train journey, and the rest of **Germany** delivers by post.
 
 Sections are organised by purpose. Every entry is tagged with its location, so a section can be
-scanned by distance. Opening times, membership terms and prices change; official pages should be
-consulted before travelling or ordering.
+scanned by distance. Opening times, membership terms and prices change, and the
+official pages govern.
 
 ---
 

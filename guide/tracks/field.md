@@ -53,14 +53,14 @@ from the viewpoint it was trained on.
 
 Test in the potted-plant corridor first; move to real rows through the people who work with them.
 
-- [[Campus Klein-Altendorf]] is where PhenoRob runs its field experiments, and it is reached
-  through the groups that work there.
+- [[Campus Klein-Altendorf]] is where PhenoRob runs its field experiments; you reach it through
+  the groups that work there.
 - Record every run with [[rosbag2]] and note the time of day. Outdoor light changes by the
   minute.
 
 ## Show
 
-Aim for the [[Field Robot Event]], the student contest built for exactly this.
+Aim for the [[Field Robot Event]], the student contest built for this.
 
 - Share it with the [[ROS Agriculture]] community, and publish any images you labelled.
 - For more open agricultural technology to build on, see [[awesome-agriculture]].

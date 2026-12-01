@@ -12,7 +12,7 @@ done: >-
 
 Simulation is where mistakes are cheap: a planner that drives into a wall costs nothing on
 screen. It also answers the questions the parts list depends on (which sensors, which motors,
-how much computing) before any money is spent.
+how much computing) before you spend any money.
 
 ## Do this
 
@@ -55,8 +55,8 @@ Coming up in Bonn and online, for this step:
 
 - **Perfecting the simulation.** It only has to be good enough to choose the parts and prove
   the logic. The real robot will behave differently anyway.
-- **Never trying a second machine.** "It works on my laptop" is the most common reason a
-  project stalls on the day a teammate joins.
+- **Never trying a second machine.** "It works on my laptop" stalls many a project on the day a
+  teammate joins.
 - **Choosing the simulator for its looks.** Use the one your track's software supports out of
   the box.
 

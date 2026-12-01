@@ -40,13 +40,12 @@ No venue in Bonn rents out space for driving, flying or testing robots. What wor
 - **Drones**: indoors first. Outdoors, most of the city is covered by geographical zones; see
   [the drone rules](tracks/drone.md#before-you-fly).
 
-A dedicated workshop space is a Year 2 goal on Robonn's roadmap. Until then, this is a
-gap, and it is written down as one.
+Robonn plans a workshop space of its own for Year 2. Until then, Bonn has this gap, and this page
+names it.
 
 ## Buy {#buy}
 
-Parts are mostly ordered online, and shops in Germany usually deliver within a few working
-days.
+Most parts come by post: shops in Germany usually deliver within a few working days.
 
 - [[BerryBase]]
 - [[reichelt elektronik]]
@@ -77,15 +76,15 @@ Money for parts is the hardest thing to find at the first-build stage. What exis
 
 - **Registered student groups.** Through the [[AStA — student groups|AStA]], a registered
   student group can book rooms, borrow the AStA's equipment, and apply for money for events that
-  benefit Bonn's students. The money is reimbursed afterwards against receipts; it is not a
+  benefit Bonn's students. The AStA pays the money back afterwards against receipts; it is not a
   budget for parts.
-- **Your course.** Builds that are part of a course or thesis can use university services, such
-  as the free [[HRZ 3D printing service]], through teaching staff.
+- **Your course.** A build that is part of a course or thesis can use university services, such
+  as the free [[HRZ 3D printing service]], through its teaching staff.
 - **Once it could become a company.** Free advice from [[enaCom — Uni Bonn Transfer Center]], then
   grants such as [[Gründungsstipendium.NRW]] and [[EXIST-Gründungsstipendium]]. See
   [after the first build](steps/after.md#start-a-company).
 
-Until then, a first build is paid for by choosing a cheap track. The
+Until then, keep a first build cheap by choosing a cheap track: the
 [sensor rig](tracks/sensor.md) and [software](tracks/software.md) tracks cost little or
 nothing.
 
@@ -102,5 +101,5 @@ MakerSpace open evenings, and the fairs to [show a build at](steps/show.md#pick-
 
 {{ glance }}
 
-Arriving, registering, finding a room, and what a month costs are covered in the
-[city playbook](../docs/builder_helpers.md).
+The [city playbook](../docs/builder_helpers.md) covers arriving, registering, finding a room, and
+what a month costs.
