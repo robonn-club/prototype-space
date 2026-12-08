@@ -9,7 +9,7 @@ abstract: >-
   access around Bonn and North Rhine-Westphalia, funding contacts, product
   compliance references, and routes to publishing finished work.
 authors:
-  - name: "Robonn — Robotics Club, University of Bonn"
+  - name: "Robonn"
 repository-code: "https://github.com/robonn-club/prototype-space"
 url: "https://robonn-club.github.io/prototype-space/"
 license: CC-BY-4.0

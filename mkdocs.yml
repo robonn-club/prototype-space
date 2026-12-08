@@ -6,7 +6,7 @@ site_url: https://robonn-club.github.io/prototype-space/
 repo_url: https://github.com/robonn-club/prototype-space
 repo_name: robonn-club/prototype-space
 edit_uri: ""
-copyright: Robonn · the robotics club at Universität Bonn · content CC BY 4.0
+copyright: Robonn · content CC BY 4.0
 
 # guide/ and docs/ at the repo root are the source of truth; build.py stages
 # the site here, generating the front page, overviews and the browse view.

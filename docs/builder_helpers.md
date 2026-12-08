@@ -144,7 +144,7 @@ that cannot be verified.
 
 *A small city, which cuts both ways: fewer events, but the same faces twice.*
 
-- **[Robonn](https://discord.gg/sm8nDRntRE)** — The robotics club at Universität Bonn that keeps this guide, whose Discord is where members find teammates and a second opinion on a build. — `free` · `bonn`
+- **[Robonn](https://discord.gg/sm8nDRntRE)** — The club that keeps this guide, whose Discord is where members find teammates and a second opinion on a build. — `free` · `bonn`
 - **[Meetup — Bonn](https://www.meetup.com/cities/de/bonn/)** — The listing where most of the city's technical meetups are announced, and the fastest way to find what runs regularly. — `free` · `bonn`
 - **[AStA Bonn](https://www.asta-bonn.de/)** — The student body, whose registration as a student group is what unlocks rooms, funding and advertising across campus. — `free` · `bonn`
 - **[Lamarr Institute events](https://lamarr-institute.org/events/)** — Talks and public science evenings from the AI institute, and one of the few recurring technical audiences in the city. — `free` · `bonn`

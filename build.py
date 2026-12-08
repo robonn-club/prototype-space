@@ -907,7 +907,7 @@ def home(steps: list[Step], tracks: list[Track], answers, facts_table: dict[str,
                       "kind": "home", "hide": ["navigation", "toc"]}, f"""
 <div class="wrap hero">
   <div class="hero-say">
-    <p class="eyebrow-rule">Robonn · Universität Bonn</p>
+    <p class="eyebrow-rule">Robonn</p>
     <h1>From a robot idea to a credible first build, in Bonn.</h1>
     <p class="hero-what">A step-by-step guide for students. Each step says what to do, when
     it is done, and where in Bonn to do it, for the kind of robot you are building.</p>
@@ -968,7 +968,7 @@ def home(steps: list[Step], tracks: list[Track], answers, facts_table: dict[str,
 </section>
 
 <div class="wrap colophon">
-  <p class="colophon-what">Kept by Robonn, the robotics club at Universität Bonn, and built on a
+  <p class="colophon-what">Kept by Robonn, and built on a
   directory of {len(entries)} entries, each with one sentence on why it matters. Every external
   link is checked weekly; a dead one opens an issue.</p>
   <p class="colophon-links">

@@ -1,8 +1,7 @@
 # Prototype Space
 
 Take a robot from an idea to a first working build, one step at a time, with the places, tools and
-people in Bonn that help at each step. Made by [Robonn](https://robonn.de), the robotics club at
-Universität Bonn.
+people in Bonn that help at each step. Made by [Robonn](https://robonn.de).
 
 ## [Open the guide →](https://robonn-club.github.io/prototype-space/)
 
