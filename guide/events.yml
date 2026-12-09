@@ -20,39 +20,6 @@ events:
 
   # --- dated events, in Bonn, Sankt Augustin and online ----------------------
 
-  - title: "Ideas Competition 2026: the final"
-    organiser: Transfer Center enaCom, Uni Bonn
-    topics: [founding]
-    format: pitch night
-    region: bonn
-    date: 2026-12-01
-    time: "From 17:00; reception from about 19:00"
-    place: Rektorat of the University of Bonn (atrium)
-    cost: not stated
-    who: Open to everyone; registration requested
-    language: not stated (page in German)
-    register: https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/anmeldungen/wintersemester-2026/anmeldung-finale-ideenwettbewerb_26
-    source: https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/finale-preisverleihung-ideenwettbewerb-2026
-    more: https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/ideenwettbewerb-der-uni-bonn-2026
-    checked: 2026-11-30
-    summary: The university's best start-up ideas pitch for €7,000 in prizes, then a reception for networking.
-
-  - title: "AI People @ Uni Bonn: community kick-off"
-    organiser: Transfer Center enaCom, Uni Bonn
-    topics: [ai, founding]
-    format: meetup
-    region: bonn
-    date: 2026-12-08
-    time: "15:00–17:00"
-    place: Transfer Center enaCom, Bonn (foyer)
-    cost: not stated
-    who: Students, researchers and anyone interested in AI
-    language: English
-    register: https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/anmeldungen/wintersemester-2026/registration-ai-people-at-uni-bonn
-    source: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/ai-people-uni-bonn
-    checked: 2026-11-30
-    summary: The first meeting of a new AI community at the university, open to every discipline; its name and plans are still open.
-
   - title: "Start-up financing: understanding your options"
     organiser: Transfer Center enaCom, Uni Bonn
     topics: [founding]
@@ -66,7 +33,7 @@ events:
     language: English
     register: https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/anmeldungen/wintersemester-2026/registration-start-up_financing_12_26
     source: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/start-up-financing-understanding-your-financing-options-12-26
-    checked: 2026-11-30
+    checked: 2026-12-09
     summary: From self-funding to grants and investors, how a start-up idea gets paid for.
 
   - title: KI Stammtisch Bonn (AI meetup)
@@ -100,6 +67,22 @@ events:
     source: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/from-an-ai-idea-to-the-first-prototype
     checked: 2026-10-10
     summary: Turn an idea into a testable AI hypothesis, pick a feasible technology, and leave with a validation plan and risk checklist.
+
+  - title: "Pitch Practice × Sparkasse"
+    organiser: DIGITALHUB.DE
+    topics: [founding]
+    format: workshop
+    region: bonn
+    date: 2027-02-23
+    time: "10:00–11:30"
+    place: DIGITALHUB.DE CITYHUB, Bonn (at the main station)
+    cost: From €5
+    who: Anyone with an idea to pitch
+    language: not stated (page in German)
+    register: https://digitaler-hub-region-bonn-ag-fzrg.vivenushop.com/event/pitch-practice-x-sparkasse-ph9nxs
+    source: https://digitaler-hub-region-bonn-ag-fzrg.vivenushop.com/event/pitch-practice-x-sparkasse-ph9nxs
+    checked: 2026-12-09
+    summary: Practise your pitch on stage and get feedback on winning over investors, juries and partners in a few minutes.
 
   - title: From use case to business model
     organiser: Transfer Center enaCom, Uni Bonn
@@ -141,14 +124,14 @@ events:
     format: open house
     region: bonn
     recurring: Usually once a week, 18:00–21:00, on a day that varies
-    next: [2026-12-01, 2026-12-08]
+    next: [2026-12-22]
     place: MakerSpace Bonn
     cost: Free tour
     who: Anyone interested, guests and members
     language: not stated (site in German)
     register: No registration needed; check the calendar on the day
     source: https://www.makerspacebonn.de/index.php/der-verein/uns-kennenlernen
-    checked: 2026-11-30
+    checked: 2026-12-09
     summary: A free tour of the 3D printers, laser cutters, CNC and metal shop, and the way in to membership.
 
   - title: Offener Burgabend (open evening)
@@ -174,7 +157,7 @@ events:
     format: meetup
     region: bonn
     recurring: Second Wednesday of the month, from 17:00
-    next: [2026-10-14, 2026-12-09, 2027-01-13, 2027-02-10, 2027-03-10]
+    next: [2026-10-14, 2026-12-11, 2027-01-13, 2027-02-10, 2027-03-10]
     place: DIGITALHUB.DE CITYHUB, Bonn (at the main station)
     cost: Free
     who: Students and anyone curious about founding
@@ -182,9 +165,9 @@ events:
     register: https://www.eventbrite.de/e/grundungsstammtisch-tickets-1119012088279
     source: https://www.h-brs.de/de/gruenden/termin/stammtisch
     more: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events
-    checked: 2026-10-10
+    checked: 2026-12-09
     summary: Meet founders and people with ideas, find a co-founder, and ask experts; drinks are free.
-    note: The dates listed are from enaCom's calendar; no meetup is listed there for November.
+    note: The dates listed are from enaCom's calendar; none is listed for November, and December's is Friday 11 December, 17:00–20:00, the hub's Christmas edition.
 
   - title: Startup X Community Breakfast
     organiser: DIGITALHUB.DE
@@ -241,15 +224,15 @@ events:
     format: webinar
     region: online
     recurring: First Thursday of the month, 12:00–13:00; patents and IP alternate with copyright
-    next: [2026-11-05, 2026-12-03]
     place: Online (Webex)
     cost: Free
     who: not stated
     language: German
     register: By email, as described on the organiser's page
     source: https://www.dpma.de/dpma/veranstaltungen/workshops/index.html
-    checked: 2026-10-10
-    summary: A lunchtime hour on what can be protected and how; 5 November covers patents and IP rights, 3 December copyright.
+    checked: 2026-12-09
+    summary: A lunchtime hour on what can be protected and how, alternating between patents and IP rights and copyright.
+    note: The organiser lists dates only through December; no dates for next year were published when this was checked.
 
   - title: Patent consultation
     organiser: IHK Bonn/Rhein-Sieg
