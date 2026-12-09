@@ -56,7 +56,7 @@ Licences section of [certification_resources.md](certification_resources.md).
 - **[TUM RGB-D](https://cvg.cit.tum.de/data/datasets/rgbd-dataset)** — Kinect colour and depth sequences at 30 Hz with motion-capture ground truth, and the standard first benchmark for RGB-D SLAM. — `CC BY 4.0`
 - **[EuRoC MAV](https://projects.asl.ethz.ch/datasets/doku.php?id=kmavvisualinertialdatasets)** — Stereo and inertial recordings from a micro aerial vehicle with millimetre-accurate ground truth, and the reference benchmark for visual-inertial odometry.
 - **[Newer College](https://ori-drs.github.io/newer-college-dataset/)** — Handheld lidar, inertial and vision sequences through indoor and outdoor college grounds, with survey-grade ground truth.
-- **[Oxford RobotCar](https://robotcar-dataset.robots.ox.ac.uk/)** — Over a hundred traversals of one Oxford route across a full year, capturing seasonal, weather and construction change for long-term localisation. — `CC BY-NC-SA 4.0`
+- **[Oxford RobotCar](https://doi.org/10.1177/0278364916679498)** — Over a hundred traversals of one Oxford route across a full year, capturing seasonal, weather and construction change for long-term localisation; the dataset's download site has been unreachable since November 2026, so the link is to its paper. — `CC BY-NC-SA 4.0`
 
 ---
 
@@ -65,7 +65,7 @@ Licences section of [certification_resources.md](certification_resources.md).
 *Terrain, navigation and mission data from robots operating where nobody can service them.*
 
 - **[NASA Planetary Data System](https://pds.nasa.gov/)** — NASA's long-term archive of data returned from planetary missions, covering orbital, landed and robotic acquisitions across discipline nodes.
-- **[ESA Planetary Science Archive](https://psa.esa.int/psa/)** — The European counterpart, holding data returned by ESA's planetary missions.
+- **[ESA Planetary Science Archive](https://www.cosmos.esa.int/web/psa/psa-introduction)** — The European counterpart, holding data returned by ESA's planetary missions.
 - **[NASA Open Data Portal](https://data.nasa.gov/)** — The general NASA catalogue, broader than planetary science, and the route to individual mission datasets.
 - **[AI4Mars](https://data.nasa.gov/dataset/ai4mars-a-dataset-for-terrain-aware-autonomous-driving-on-mars)** — Terrain segmentation labels over Curiosity, Opportunity and Spirit imagery across four classes of soil, bedrock, sand and large rock, crowdsourced and reviewed by mission rover planners.
 - **[DLR Robotics and Mechatronics](https://github.com/DLR-RM)** — Open code and data releases from DLR's robotics institute, including planetary-analogue navigation work.
