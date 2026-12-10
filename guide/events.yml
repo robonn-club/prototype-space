@@ -134,23 +134,6 @@ events:
     checked: 2026-12-09
     summary: A free tour of the 3D printers, laser cutters, CNC and metal shop, and the way in to membership.
 
-  - title: Offener Burgabend (open evening)
-    organiser: Datenburg e.V.
-    topics: [making, software]
-    format: open house
-    region: bonn
-    recurring: Every Tuesday from 18:00
-    weekday: tuesday
-    place: Datenburg, Bonner Altstadt
-    cost: not stated
-    who: Everyone; no prior knowledge needed
-    language: not stated (site in German)
-    register: No registration needed
-    source: https://datenburg.org/
-    checked: 2026-10-10
-    summary: Bonn's hackspace opens its doors weekly for projects, electronics and software questions.
-    note: Its Raspberry Pi workshop is not offered for the time being.
-
   - title: Gründungsstammtisch (founders' meetup)
     organiser: Start-up-Manufaktur (H-BRS), enaCom and DIGITALHUB.DE
     topics: [founding]
