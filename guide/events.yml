@@ -5,7 +5,7 @@
 # sources: twice while this list was first researched they gave a wrong date.
 #
 # You do not need to delete past events: build.py hides a dated event the day
-# after it ends (Bonn time), and the site rebuilds every night. Every Sunday the
+# after it ends (Bonn time), and the site rebuilds every night. Every Monday morning the
 # event finder (find_events.py) proposes new listings from the organisers' own
 # calendars in a pull request, and the events review (`python3 build.py --events`)
 # lists what to delete, recheck or fill in. CONTRIBUTING.md, "Adding an event",
@@ -320,7 +320,7 @@ events:
     summary: The student contest for autonomous robots in real crop rows.
 
 # Where to look for new listings. The events page shows this list as Resources,
-# and the weekly review links it. Every Sunday the event finder (find_events.py)
+# and the weekly review links it. Every Monday morning the event finder (find_events.py)
 # reads each source that has a `calendar` (an iCal address) or a `reader` (one
 # of the page readers in find_events.py: hbrs, digitalhub; enacom also reads each
 # event's own page) and proposes what is new in a pull request. `organiser` is

@@ -8,6 +8,9 @@ on:
   # without anyone editing guide/events.yml (build.py compares with today).
   schedule:
     - cron: "15 3 * * *"   # 03:15 UTC, 04:15 or 05:15 in Bonn
+    # Mondays again at 11:00 UTC (12:00 in Bonn in winter, 13:00 in summer), so
+    # events/events.json carries the morning's merges when Ludwig posts at 14:00.
+    - cron: "0 11 * * 1"
 
 # Set Settings → Pages → Source to "GitHub Actions" once, and this takes over.
 permissions:

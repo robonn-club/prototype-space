@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The weekly event finder: propose new listings from organisers' own calendars.
 
-Every Sunday the "Find events" workflow runs this script. It reads the calendars
+Every Monday morning the "Find events" workflow runs this script. It reads the calendars
 and event lists named under `sources:` in guide/events.yml, drops everything that
 is already listed, already proposed, over, off-topic, outside Bonn or not open to
 students, reads each remaining event's own page for the details a card shows,
