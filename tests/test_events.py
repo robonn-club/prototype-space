@@ -6,6 +6,7 @@ No browser needed; the deploy workflow runs these before every build.
 """
 
 import datetime as dt
+import json
 import sys
 import tempfile
 import unittest
@@ -187,6 +188,68 @@ class Calendar(unittest.TestCase):
                       dt.datetime(2026, 10, 10, tzinfo=dt.timezone.utc), "")
         self.assertIn("DTSTART;VALUE=DATE:20261116", text)
         self.assertIn("DTEND;VALUE=DATE:20261123", text)
+
+
+
+class Feed(unittest.TestCase):
+    """events.json, the feed the club's Discord bot reads: its shape is a contract."""
+    KEYS = {"id", "title", "date", "end", "time", "place", "region", "recurring", "link"}
+    PAGE = "https://example.org/events/"
+
+    def feed(self, day):
+        _, listings, _ = load(day)
+        return json.loads(json.dumps(ev.feed(listings, day, self.PAGE), ensure_ascii=False))
+
+    def by_title(self, day):
+        return {i["title"]: i for i in self.feed(day)["events"]}
+
+    def test_the_file_has_a_fixed_shape(self):
+        data = self.feed(D(2026, 10, 14))
+        self.assertEqual(set(data), {"version", "generated", "timezone", "page", "events"})
+        self.assertEqual((data["version"], data["generated"], data["timezone"], data["page"]),
+                         (1, "2026-10-14", "Europe/Berlin", self.PAGE))
+        self.assertTrue(data["events"])
+        for item in data["events"]:
+            self.assertEqual(set(item), self.KEYS, item["title"])
+            self.assertLessEqual(D.fromisoformat(item["date"]), D.fromisoformat(item["end"]))
+            self.assertTrue(item["link"].startswith("https://"))
+            self.assertIn(item["region"], ev.REGIONS)
+            for key in ("time", "recurring"):
+                self.assertIsInstance(item[key], (str, type(None)), item["title"])
+
+    def test_events_are_in_date_order(self):
+        dates = [i["date"] for i in self.feed(D(2026, 10, 14))["events"]]
+        self.assertEqual(dates, sorted(dates))
+
+    def test_past_events_are_left_out(self):
+        self.assertIn("KI Summit Bonn", self.by_title(D(2026, 10, 15)))
+        self.assertNotIn("KI Summit Bonn", self.by_title(D(2026, 10, 16)))
+
+    def test_programmes_without_a_next_date_are_left_out(self):
+        self.assertIn("Offene Tür (open evening)", self.by_title(D(2026, 10, 14)))
+        self.assertNotIn("Offene Tür (open evening)", self.by_title(D(2026, 10, 20)))
+
+    def test_a_single_event_gives_its_days_and_time(self):
+        summit = self.by_title(D(2026, 10, 14))["KI Summit Bonn"]
+        self.assertEqual((summit["date"], summit["end"], summit["time"], summit["recurring"]),
+                         ("2026-10-15", "2026-10-15", "18:00–21:00", None))
+        self.assertEqual(summit["id"], "ki-summit-bonn-2026-10-15")
+        hackathon = self.by_title(D(2026, 11, 20))["Green Bonn Hackathon 2026"]
+        self.assertEqual((hackathon["date"], hackathon["end"]), ("2026-11-16", "2026-11-22"))
+
+    def test_a_programme_gives_its_next_date_and_its_rhythm(self):
+        items = self.by_title(D(2026, 10, 14))
+        evening = items["Offener Burgabend (open evening)"]
+        self.assertEqual((evening["date"], evening["end"]), ("2026-10-20", "2026-10-20"))
+        self.assertEqual(evening["recurring"], "Every Tuesday from 18:00")
+        self.assertIsNone(evening["time"])                             # no range in the text
+        self.assertEqual(items["Offene Tür (open evening)"]["time"], "18:00–21:00")
+
+    def test_an_unknown_time_is_null(self):
+        for value in ("not stated", None):
+            listings, _, problems = Cards().load(entry(time=value))
+            self.assertEqual(problems, [])
+            self.assertIsNone(ev.feed(listings, D(2026, 10, 10), self.PAGE)["events"][0]["time"])
 
 
 if __name__ == "__main__":

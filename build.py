@@ -16,7 +16,8 @@ leaving a dead reference behind. The front page, the step and track headers,
 the per-track table on every step, the overview pages and the filterable
 browse view are all generated from those two layers: nothing is typed twice.
 
-    python3 build.py            stage into _build/docs for `mkdocs build`
+    python3 build.py            stage into _build/docs for `mkdocs build`, with
+                                events/cal/events.ics and events/events.json
     python3 build.py --serve    stage, then start the dev server
     python3 build.py --check    after `mkdocs build`: every internal link and
                                 anchor in _build/site must resolve
@@ -51,6 +52,7 @@ STAGE = ROOT / "_build"
 DOCS = STAGE / "docs"
 SITE = STAGE / "site"
 REPO = "https://github.com/robonn-club/prototype-space"
+SITE_URL = "https://robonn-club.github.io/prototype-space/"   # site_url in mkdocs.yml
 DISCORD = "https://discord.gg/sm8nDRntRE"
 JOIN = "https://tally.so/r/Pd8Zae"
 EVENTS_FILE = GUIDE / "events.yml"
@@ -1172,6 +1174,11 @@ def main() -> int:
     now = dt.datetime.now(dt.timezone.utc)
     (cal / "events.ics").write_bytes(ev.ics(dated, day, now, REPO).encode("utf-8"))
 
+    # The same listings as JSON, for the club's Discord digest (CONTRIBUTING.md, "The events feed").
+    events_feed = ev.feed(listings, day, SITE_URL + "events/")
+    (DOCS / "events" / "events.json").write_text(
+        json.dumps(events_feed, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
     assets = DOCS / "assets"
     shutil.copytree(ROOT / "site_assets", assets)
     public = [{k: v for k, v in e.items() if k != "desc_md"} for e in entries]
@@ -1189,6 +1196,7 @@ def main() -> int:
     live = ev.upcoming(listings, day)
     print(f"  events     {sum(not e.recurring for e in live)} dated and {sum(e.recurring for e in live)} "
           f"recurring listings live on {day}, {sum(e.past(day) for e in listings)} past (hidden)")
+    print(f"  feed       {len(events_feed['events'])} events with a next date → events/events.json")
     return 0
 
 

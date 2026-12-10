@@ -145,7 +145,8 @@ because it was checked.
 Workshops, meetups, hackathons, courses and regular meetings live in
 [`guide/events.yml`](guide/events.yml). The build turns them into the
 [events page](https://robonn-club.github.io/prototype-space/events/), the "what's on" lists on the
-front page, the steps and the Bonn page, step 6's dates, and a calendar file.
+front page, the steps and the Bonn page, step 6's dates, a calendar file, and a JSON feed for the
+club's Discord.
 
 Each card on the events page is kept short: the date, the format and organiser, the title and
 summary, when, where, the cost if the organiser states one, and one *Page* button to the `source`.
@@ -241,6 +242,30 @@ greyed out until an organisation owner ticks the same box in the organisation's 
 tick it here too. The default token can stay read-only. GitHub also pauses
 scheduled workflows in a repository with no activity for 60 days; if the nightly rebuild or a
 Sunday workflow stops, re-enable it under *Actions*.
+
+### The events feed
+
+Every build writes the upcoming events to
+[`events/events.json`](https://robonn-club.github.io/prototype-space/events/events.json), so the
+club's Discord bot can post them without reading `guide/events.yml`. The feed changes only through
+`guide/events.yml`; never edit it by hand.
+
+The file holds `version`, `generated` (the build day in Bonn), `timezone` (`Europe/Berlin`),
+`page` (the events page) and `events`, sorted by date and then title. Each event has these fields:
+
+| Field | What it holds |
+|---|---|
+| `id` | A stable key, also the event's anchor on the events page. |
+| `title`, `place`, `region` | As in `guide/events.yml`. |
+| `date` | The next date, as `2026-12-15`: a single event's first day, or a programme's next meeting. |
+| `end` | A single event's last day; the same as `date` for a programme. |
+| `time` | A single event's `time`, or `null` if unchecked or not stated. For a programme, the range in its `recurring` text, such as `"18:00–21:00"`, or `null`. |
+| `recurring` | A programme's `recurring` text, or `null` for a single event. |
+| `link` | The organiser's page, the event's `source`. |
+
+The feed leaves out events that have ended and programmes with no known next date. A multi-day
+event stays in until its `end`, so its `date` may lie in the past. `version` rises only when a field
+is renamed, removed or changes meaning.
 
 ### Before opening a pull request for an event
 

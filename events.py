@@ -436,6 +436,40 @@ def ics(items: list[Event], day: dt.date, now: dt.datetime, site: str) -> str:
     return "\r\n".join(lines) + "\r\n"
 
 
+# --- the JSON feed --------------------------------------------------------------
+
+FEED_VERSION = 1   # change only when a field is renamed, removed or changes meaning
+
+
+def feed(events: list[Event], day: dt.date, page: str) -> dict:
+    """Upcoming events with a next date, for the Discord digest. One entry per
+    event or programme, in date order; CONTRIBUTING.md documents each field."""
+    items = []
+    for e in upcoming(events, day):
+        d = e.next_date()
+        if d is None:
+            continue
+        if e.recurring:
+            match = TIME.search(str(e["recurring"]))
+            time = match.group(0) if match else None
+        else:
+            time = str(e["time"]) if known(e["time"]) else None
+        items.append({
+            "id": e.id,
+            "title": str(e["title"]),
+            "date": d.isoformat(),
+            "end": (d if e.recurring else e.finish).isoformat(),
+            "time": time,
+            "place": str(e["place"]),
+            "region": e["region"],
+            "recurring": str(e["recurring"]) if e.recurring else None,
+            "link": str(e["source"]),
+        })
+    items.sort(key=lambda i: (i["date"], i["title"]))
+    return {"version": FEED_VERSION, "generated": day.isoformat(), "timezone": "Europe/Berlin",
+            "page": page, "events": items}
+
+
 # --- the weekly review ---------------------------------------------------------
 
 def report(events: list[Event], sources: list[dict], day: dt.date) -> tuple[str, bool]:
