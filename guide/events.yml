@@ -319,6 +319,65 @@ events:
     checked: 2026-10-20
     summary: The student contest for autonomous robots in real crop rows.
 
+  # --- proposed by the weekly finder on 2026-12-06: check each against its page,
+  # rewrite the summary, fix place and cost, delete what does not fit ---
+
+  - title: "Kurbeln gegen die Kälte: Mützen & Schals stricken"
+    organiser: "MakerSpace Bonn e.V."
+    topics: [making]
+    format: meetup
+    region: bonn
+    date: 2026-12-06
+    time: "14:30–17:30"
+    place: "MakerSpace Bonn"
+    cost: ~
+    source: "https://tickets.makerspacebonn.de/msb/kurbeln-26/"
+    checked: 2026-12-06
+    summary: "Tickets: https://tickets.makerspacebonn.de/msb/kurbeln-26/ Veranstalter: MakerSpace Bonn e.V."
+
+  - title: "Gründungsstammtisch - Hub Christmas"
+    organiser: "Transfer Center enaCom, Uni Bonn"
+    topics: [founding]
+    format: meetup
+    region: bonn
+    date: 2026-12-11
+    time: "17:00–20:00"
+    place: "DIGITALHUB.DE CITYHUB, Bonn (at the main station)"
+    cost: not stated
+    who: "Students Researchers"
+    language: "German and English"
+    register: "https://www.eventbrite.de/e/grundungsstammtisch-tickets-1119012088279"
+    source: "https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/gruendungsstammtisch-dez26"
+    checked: 2026-12-06
+    summary: "Wir laden alle Gründungsinteressenten herzlich zu unserem monatlichen Gründungsstammtisch ein."
+
+  - title: "Digital Health Meetup"
+    organiser: "DIGITALHUB.DE"
+    topics: [founding]
+    format: meetup
+    region: bonn
+    date: 2027-01-26
+    time: "16:00–18:00"
+    place: "DIGITALHUB.DE CITYHUB, Bonn (at the main station)"
+    cost: ~
+    source: "https://www.eventbrite.de/e/digital-health-meetup-tickets-2004943712616?aff=oddtdtcreator"
+    checked: 2026-12-06
+    summary: "Spannende Keynote, Startup-Pitches und Networking beim Pizza essen."
+
+  - title: "Pitch Practice X Sparkasse"
+    organiser: "DIGITALHUB.DE"
+    topics: [founding]
+    format: pitch night
+    region: bonn
+    date: 2027-02-23
+    time: "10:00–11:30"
+    place: "DIGITALHUB.DE CITYHUB, Bonn (at the main station)"
+    cost: ~
+    source: "https://digitaler-hub-region-bonn-ag-fzrg.vivenushop.com/event/pitch-practice-x-sparkasse-ph9nxs"
+    checked: 2026-12-06
+    summary: "See the organiser's page for the details."
+
+
 # Where to look for new listings. The events page shows this list as Resources,
 # and the weekly review links it. Every Monday morning the event finder (find_events.py)
 # reads each source that has a `calendar` (an iCal address) or a `reader` (one
