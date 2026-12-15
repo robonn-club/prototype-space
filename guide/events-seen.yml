@@ -2,12 +2,6 @@
 # deleted from its pull request is not proposed again. Entries go a month after the event.
 
 seen:
-- url: https://events.lamarr-institute.org/event/501
-  date: '2026-11-05'
-  title: Tutorial on Agentive AI for Scientific Discovery
-- url: https://events.lamarr-institute.org/event/505
-  date: '2026-11-13'
-  title: Seminar | Agentic Workflows for Research
 - url: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/joint-business-winter-school-from-research-to-use-case
   date: '2026-11-23'
   title: 'NeurotechEU Winter School: From Research to Use Case'
@@ -56,3 +50,9 @@ seen:
 - url: https://digitaler-hub-region-bonn-ag-fzrg.vivenushop.com/event/pitch-practice-x-sparkasse-ph9nxs
   date: '2027-02-23'
   title: Pitch Practice X Sparkasse
+- url: https://tickets.makerspacebonn.de/msb/kurbeln-1912
+  date: '2026-12-19'
+  title: 'Kurbeln gegen die Kälte: Mützen & Schals stricken'
+- url: https://tickets.makerspacebonn.de/msb/kurbeln-2012
+  date: '2026-12-20'
+  title: 'Kurbeln gegen die Kälte: Mützen & Schals stricken'
