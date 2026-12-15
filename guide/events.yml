@@ -319,6 +319,36 @@ events:
     checked: 2026-10-20
     summary: The student contest for autonomous robots in real crop rows.
 
+  # --- proposed by the weekly finder on 2026-12-15: check each against its page,
+  # rewrite the summary, fix place and cost, delete what does not fit ---
+
+  - title: "Kurbeln gegen die Kälte: Mützen & Schals stricken"
+    organiser: "MakerSpace Bonn e.V."
+    topics: [making]
+    format: meetup
+    region: bonn
+    date: 2026-12-19
+    time: "11:00–14:00"
+    place: "MakerSpace Bonn"
+    cost: ~
+    source: "https://tickets.makerspacebonn.de/msb/kurbeln-1912/"
+    checked: 2026-12-15
+    summary: "Tickets: https://tickets.makerspacebonn.de/msb/kurbeln-1912/ Veranstalter: MakerSpace Bonn e.V."
+
+  - title: "Kurbeln gegen die Kälte: Mützen & Schals stricken"
+    organiser: "MakerSpace Bonn e.V."
+    topics: [making]
+    format: meetup
+    region: bonn
+    date: 2026-12-20
+    time: "14:30–17:30"
+    place: "MakerSpace Bonn"
+    cost: ~
+    source: "https://tickets.makerspacebonn.de/msb/kurbeln-2012/"
+    checked: 2026-12-15
+    summary: "Tickets: https://tickets.makerspacebonn.de/msb/kurbeln-2012/ Veranstalter: MakerSpace Bonn e.V."
+
+
 # Where to look for new listings. The events page shows this list as Resources,
 # and the weekly review links it. Every Monday morning the event finder (find_events.py)
 # reads each source that has a `calendar` (an iCal address) or a `reader` (one
