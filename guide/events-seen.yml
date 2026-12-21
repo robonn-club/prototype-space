@@ -2,12 +2,6 @@
 # deleted from its pull request is not proposed again. Entries go a month after the event.
 
 seen:
-- url: https://events.lamarr-institute.org/event/501
-  date: '2026-11-05'
-  title: Tutorial on Agentive AI for Scientific Discovery
-- url: https://events.lamarr-institute.org/event/505
-  date: '2026-11-13'
-  title: Seminar | Agentic Workflows for Research
 - url: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/joint-business-winter-school-from-research-to-use-case
   date: '2026-11-23'
   title: 'NeurotechEU Winter School: From Research to Use Case'
@@ -26,12 +20,6 @@ seen:
 - url: https://www.digitalhub.de/en/eventkalender-intern/startup-x-community-breakfast-6-copy
   date: '2027-04-07'
   title: Startup X Community Breakfast
-- url: https://tickets.makerspacebonn.de/msb/msb-lan26-2
-  date: '2026-11-14'
-  title: MakerSpace LAN Party 2026 die 2.
-- url: https://tickets.makerspacebonn.de/msb/popup-card26
-  date: '2026-11-15'
-  title: Pop-Up card Workshop
 - url: https://tickets.makerspacebonn.de/msb/nikolaus26
   date: '2026-11-28'
   title: Workshop Demystifizierung Lebkuchenhaus bauen
@@ -56,3 +44,15 @@ seen:
 - url: https://digitaler-hub-region-bonn-ag-fzrg.vivenushop.com/event/pitch-practice-x-sparkasse-ph9nxs
   date: '2027-02-23'
   title: Pitch Practice X Sparkasse
+- url: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/ai-people-uni-bonn-jan27
+  date: '2027-01-21'
+  title: AI People@ Uni Bonn Community Event
+- url: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/exploring-entrepreneurship-through-play-and-impro-theater
+  date: '2027-01-26'
+  title: Exploring Entrepreneurship through Play and Impro Theater
+- url: https://tickets.makerspacebonn.de/msb/cnc-0402
+  date: '2027-02-04'
+  title: Workshop Grundlagen CNC-Fräse / Einweisung Yeti
+- url: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/start-up-spring-school-2027
+  date: '2027-03-08'
+  title: Start-Up Spring School 2027
