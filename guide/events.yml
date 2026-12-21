@@ -20,22 +20,6 @@ events:
 
   # --- dated events, in Bonn, Sankt Augustin and online ----------------------
 
-  - title: "Start-up financing: understanding your options"
-    organiser: Transfer Center enaCom, Uni Bonn
-    topics: [founding]
-    format: talk
-    region: online
-    date: 2026-12-15
-    time: "11:00–12:30"
-    place: Online, Transfer Center enaCom
-    cost: not stated
-    who: Students, researchers and anyone interested
-    language: English
-    register: https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/anmeldungen/wintersemester-2026/registration-start-up_financing_12_26
-    source: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/start-up-financing-understanding-your-financing-options-12-26
-    checked: 2026-12-09
-    summary: From self-funding to grants and investors, how a start-up idea gets paid for.
-
   - title: KI Stammtisch Bonn (AI meetup)
     organiser: KI Summit Bonn (meetup group)
     topics: [ai]
@@ -115,6 +99,71 @@ events:
     source: https://www.digitalhub.de/en/eventkalender-intern/female-founders-venture-summit-2027
     checked: 2026-11-03
     summary: Women founders pitch for the Female Innovation Award, with keynotes and networking with investors.
+
+  - title: AI People@ Uni Bonn Community Event
+    organiser: Transfer Center enaCom, Uni Bonn
+    topics: [ai, founding]
+    format: meetup
+    region: bonn
+    date: 2027-01-21
+    time: "15:00–17:00"
+    place: Transfer Center enaCom, Bonn
+    cost: not stated
+    who: Students and researchers of Uni Bonn
+    language: English
+    register: https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/anmeldungen/wintersemester-2026/registration-ai-people-at-uni-bonn-jan27
+    source: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/ai-people-uni-bonn-jan27
+    checked: 2026-12-21
+    summary: A meet-up of a new AI community at Uni Bonn, to swap ideas and find people to work with.
+
+  - title: Exploring Entrepreneurship through Play and Impro Theater
+    organiser: IMPULSE, Uni Bonn
+    topics: [founding]
+    format: workshop
+    region: bonn
+    date: 2027-01-26
+    time: "15:00–18:15"
+    place: IMPULSE, Bonn
+    cost: not stated
+    who: All interested
+    language: English
+    register: By email, as described on the organiser's page
+    source: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/exploring-entrepreneurship-through-play-and-impro-theater
+    checked: 2026-12-21
+    summary: Building blocks, a short lecture and improvisation theatre on how founders solve problems. Register by 18 January.
+
+  - title: Workshop Grundlagen CNC-Fräse / Einweisung Yeti
+    organiser: MakerSpace Bonn e.V.
+    topics: [making]
+    format: workshop
+    region: bonn
+    date: 2027-02-04
+    time: "18:00–21:30"
+    place: MakerSpace Bonn
+    cost: Free ticket
+    who: MakerSpace members
+    language: not stated (page in German)
+    register: https://tickets.makerspacebonn.de/msb/cnc-0402/
+    source: https://tickets.makerspacebonn.de/msb/cnc-0402/
+    checked: 2026-12-21
+    summary: Pick cutters, set speed and feed, and mill a small example. Afterwards you may use the Yeti CNC router yourself.
+
+  - title: Start-Up Spring School 2027
+    organiser: Transfer Center enaCom, Uni Bonn
+    topics: [founding]
+    format: course
+    region: bonn
+    date: 2027-03-08
+    end: 2027-03-12
+    time: ~
+    place: Transfer Center enaCom and DIGITALHUB.DE CITYHUB, Bonn
+    cost: Free
+    who: Students, researchers, staff and alumni of Uni Bonn and H-BRS
+    language: German and English
+    register: https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/anmeldungen/wintersemester-2026/spring-school-2027
+    source: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/start-up-spring-school-2027
+    checked: 2026-12-21
+    summary: Five days in a team from idea to pitch, with user interviews and a first prototype. You need no idea of your own.
 
   # --- recurring programmes ---------------------------------------------------
 
@@ -223,12 +272,10 @@ events:
     format: consultation
     region: bonn
     recurring: A few dates a year (2026 in February, June, September and December), 16:00–17:00
-    next: [2026-12-01]
     place: By phone
     cost: Free; about 15 minutes each
     who: Aimed at businesses; the page does not say whether students can book
     language: German
-    register: https://event.ihk-bonn.de/b?p=patentberatunghfc
     source: https://www.ihk-bonn.de/innovation-und-umwelt/innovation/gewerbliche-schutzrechte
     checked: 2026-10-10
     summary: Fifteen minutes with a patent attorney for a first answer on protecting an invention.
@@ -318,71 +365,6 @@ events:
     source: https://www.fieldrobotevent.eu/
     checked: 2026-10-20
     summary: The student contest for autonomous robots in real crop rows.
-
-  # --- proposed by the weekly finder on 2026-12-21: check each against its page,
-  # rewrite the summary, fix place and cost, delete what does not fit ---
-
-  - title: "AI People@ Uni Bonn Community Event"
-    organiser: "Transfer Center enaCom, Uni Bonn"
-    topics: [ai, founding]
-    format: meetup
-    region: bonn
-    date: 2027-01-21
-    time: "15:00–17:00"
-    place: "Transfer Center enaCom, Bonn"
-    cost: not stated
-    who: "Students Researchers All interested"
-    language: "English"
-    register: "https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/anmeldungen/wintersemester-2026/registration-ai-people-at-uni-bonn-jan27"
-    source: "https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/ai-people-uni-bonn-jan27"
-    checked: 2026-12-21
-    summary: "This event is an opportunity to meet like-minded people from different disciplines, exchange ideas, and discover opportunities for collaboration."
-
-  - title: "Exploring Entrepreneurship through Play and Impro Theater"
-    organiser: "Transfer Center enaCom, Uni Bonn"
-    topics: [founding]
-    format: meetup
-    region: bonn
-    date: 2027-01-26
-    time: "15:00–18:15"
-    place: "IMPULSE, Bonn"
-    cost: not stated
-    who: "All interested"
-    language: "English"
-    source: "https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/exploring-entrepreneurship-through-play-and-impro-theater"
-    checked: 2026-12-21
-    summary: "The event explores research on problem-solving in entrepreneurial contexts through interactive bodily experiences."
-
-  - title: "Workshop Grundlagen CNC-Fräse / Einweisung Yeti"
-    organiser: "MakerSpace Bonn e.V."
-    topics: [making]
-    format: workshop
-    region: bonn
-    date: 2027-02-04
-    time: "18:00–21:30"
-    place: "MakerSpace Bonn"
-    cost: ~
-    source: "https://tickets.makerspacebonn.de/msb/cnc-0402/"
-    checked: 2026-12-21
-    summary: "Tickets: https://tickets.makerspacebonn.de/msb/cnc-0402/ Veranstalter: MakerSpace Bonn e.V."
-
-  - title: "Start-Up Spring School 2027"
-    organiser: "Transfer Center enaCom, Uni Bonn"
-    topics: [founding]
-    format: course
-    region: bonn
-    date: 2027-03-08
-    end: 2027-03-12
-    time: ~
-    place: "DIGITALHUB.DE CITYHUB, Bonn (at the main station)"
-    cost: "Free"
-    who: "Students Researchers"
-    language: "German and English"
-    register: "https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/anmeldungen/wintersemester-2026/spring-school-2027"
-    source: "https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/start-up-spring-school-2027"
-    checked: 2026-12-21
-    summary: "Hier entwickelt Ihr im Team Eure eigenen Gründungsideen."
-
 
 # Where to look for new listings. The events page shows this list as Resources,
 # and the weekly review links it. Every Monday morning the event finder (find_events.py)
