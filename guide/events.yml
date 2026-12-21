@@ -319,6 +319,71 @@ events:
     checked: 2026-10-20
     summary: The student contest for autonomous robots in real crop rows.
 
+  # --- proposed by the weekly finder on 2026-12-21: check each against its page,
+  # rewrite the summary, fix place and cost, delete what does not fit ---
+
+  - title: "AI People@ Uni Bonn Community Event"
+    organiser: "Transfer Center enaCom, Uni Bonn"
+    topics: [ai, founding]
+    format: meetup
+    region: bonn
+    date: 2027-01-21
+    time: "15:00–17:00"
+    place: "Transfer Center enaCom, Bonn"
+    cost: not stated
+    who: "Students Researchers All interested"
+    language: "English"
+    register: "https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/anmeldungen/wintersemester-2026/registration-ai-people-at-uni-bonn-jan27"
+    source: "https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/ai-people-uni-bonn-jan27"
+    checked: 2026-12-21
+    summary: "This event is an opportunity to meet like-minded people from different disciplines, exchange ideas, and discover opportunities for collaboration."
+
+  - title: "Exploring Entrepreneurship through Play and Impro Theater"
+    organiser: "Transfer Center enaCom, Uni Bonn"
+    topics: [founding]
+    format: meetup
+    region: bonn
+    date: 2027-01-26
+    time: "15:00–18:15"
+    place: "IMPULSE, Bonn"
+    cost: not stated
+    who: "All interested"
+    language: "English"
+    source: "https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/exploring-entrepreneurship-through-play-and-impro-theater"
+    checked: 2026-12-21
+    summary: "The event explores research on problem-solving in entrepreneurial contexts through interactive bodily experiences."
+
+  - title: "Workshop Grundlagen CNC-Fräse / Einweisung Yeti"
+    organiser: "MakerSpace Bonn e.V."
+    topics: [making]
+    format: workshop
+    region: bonn
+    date: 2027-02-04
+    time: "18:00–21:30"
+    place: "MakerSpace Bonn"
+    cost: ~
+    source: "https://tickets.makerspacebonn.de/msb/cnc-0402/"
+    checked: 2026-12-21
+    summary: "Tickets: https://tickets.makerspacebonn.de/msb/cnc-0402/ Veranstalter: MakerSpace Bonn e.V."
+
+  - title: "Start-Up Spring School 2027"
+    organiser: "Transfer Center enaCom, Uni Bonn"
+    topics: [founding]
+    format: course
+    region: bonn
+    date: 2027-03-08
+    end: 2027-03-12
+    time: ~
+    place: "DIGITALHUB.DE CITYHUB, Bonn (at the main station)"
+    cost: "Free"
+    who: "Students Researchers"
+    language: "German and English"
+    register: "https://www.uni-bonn.de/de/forschung-lehre/transfer/transfercenter-enacom/veranstaltungen/anmeldungen/wintersemester-2026/spring-school-2027"
+    source: "https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/start-up-spring-school-2027"
+    checked: 2026-12-21
+    summary: "Hier entwickelt Ihr im Team Eure eigenen Gründungsideen."
+
+
 # Where to look for new listings. The events page shows this list as Resources,
 # and the weekly review links it. Every Monday morning the event finder (find_events.py)
 # reads each source that has a `calendar` (an iCal address) or a `reader` (one
