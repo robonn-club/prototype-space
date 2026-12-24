@@ -20,6 +20,9 @@ One task and one user: who opens the demo, and what do they get from it within a
 
 - Write down the one thing the user should see or decide, and cut every screen that does not
   serve it.
+- For the theory behind this build, see the guidebook:
+  [Python](https://robonn-club.github.io/guidebook/courses/2_python/) and
+  [Computer Vision](https://robonn-club.github.io/guidebook/courses/8_computer_vision/).
 
 ## Simulate
 

@@ -21,6 +21,9 @@ One new behaviour on a walking kit, not a robot designed from scratch.
 - A new gait, a new surface, or a new trigger. Pick one.
 - If the claim works on wheels, switch to the [mobile track](mobile.md). Legs earn their place on
   steps, rubble and grass.
+- For the theory behind this build, see the guidebook:
+  [Machine Learning](https://robonn-club.github.io/guidebook/courses/12_machine_learning/) and
+  [Control & Planning](https://robonn-club.github.io/guidebook/courses/11_control_and_planning/).
 
 ## Simulate
 

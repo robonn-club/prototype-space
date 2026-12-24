@@ -25,6 +25,10 @@ Plan the first build small and indoors: a drone under 250 grams, in a closed roo
   little. Read [the rules](#before-you-fly) before planning anything outdoors.
 - Define the mission as waypoints (take off, fly a square, land) so it can be flown in
   simulation first.
+- For the theory behind this build, see the guidebook:
+  [State Estimation](https://robonn-club.github.io/guidebook/courses/4_state_estimation/),
+  [Inertial Navigation](https://robonn-club.github.io/guidebook/courses/9_inertial_navigation/) and
+  [Control & Planning](https://robonn-club.github.io/guidebook/courses/11_control_and_planning/).
 
 ## Simulate
 

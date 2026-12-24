@@ -22,6 +22,10 @@ row.
 - Pick one job along the row: count, photograph, or find weeds. Not all three.
 - Decide whether the first build drives the row, or is a perception system that runs on recorded
   field data. The second is cheaper, and still credible.
+- For the theory behind this build, see the guidebook:
+  [Computer Vision](https://robonn-club.github.io/guidebook/courses/8_computer_vision/),
+  [Machine Learning](https://robonn-club.github.io/guidebook/courses/12_machine_learning/) and
+  [Localization](https://robonn-club.github.io/guidebook/courses/5_localization/).
 
 ## Simulate
 

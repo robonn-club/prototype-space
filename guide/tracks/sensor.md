@@ -20,6 +20,8 @@ One quantity, one place, and one question the data should answer.
 
 - "Does the soil dry out faster at the south end of the bed?" beats "monitor the garden".
 - Decide how often to measure, and for how long, before choosing the parts.
+- For the theory behind this build, see the guidebook:
+  [Python](https://robonn-club.github.io/guidebook/courses/2_python/).
 
 ## Simulate
 

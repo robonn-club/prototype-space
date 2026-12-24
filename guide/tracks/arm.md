@@ -21,6 +21,9 @@ One object, one start area, one target: the demo is pick, move, place.
 - Choose rigid objects that are easy to grasp. Soft, shiny or tangled ones are version two.
 - Decide between teaching by demonstration with [[LeRobot]] and planning with [[MoveIt 2]]. On a
   cheap printed arm, demonstration is usually the faster route to a first result.
+- For the theory behind this build, see the guidebook:
+  [Computer Vision](https://robonn-club.github.io/guidebook/courses/8_computer_vision/) and
+  [Machine Learning](https://robonn-club.github.io/guidebook/courses/12_machine_learning/).
 
 ## Simulate
 
