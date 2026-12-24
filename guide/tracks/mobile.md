@@ -21,6 +21,12 @@ A route the robot drives on its own: from one station to another and back, in on
 - Mark both stations on the floor. The demo is the robot leaving one and stopping within a hand's
   width of the other.
 - Indoors, on a flat floor, at walking pace. Outdoors is version two.
+- For the theory behind this build, see the guidebook:
+  [State Estimation](https://robonn-club.github.io/guidebook/courses/4_state_estimation/),
+  [Localization](https://robonn-club.github.io/guidebook/courses/5_localization/),
+  [Mapping](https://robonn-club.github.io/guidebook/courses/6_mapping/),
+  [SLAM](https://robonn-club.github.io/guidebook/courses/7_slam/) and
+  [Control & Planning](https://robonn-club.github.io/guidebook/courses/11_control_and_planning/).
 
 ## Simulate
 
