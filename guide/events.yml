@@ -366,6 +366,26 @@ events:
     checked: 2026-10-20
     summary: The student contest for autonomous robots in real crop rows.
 
+  # --- proposed by the weekly finder on 2026-12-28: check each against its page,
+  # rewrite the summary, fix place and cost, delete what does not fit ---
+
+  - title: "Start-ups in Clinical Translation"
+    organiser: "Transfer Center enaCom, Uni Bonn"
+    topics: [founding]
+    format: meetup
+    region: bonn
+    date: 2027-02-03
+    time: "12:00"
+    place: "Seminar Raum, Bonn"
+    cost: not stated
+    who: "All interested"
+    language: "English"
+    register: "https://www.umfrageonline.com/c/qjaarruu"
+    source: "https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/start-ups-in-clinical-translation"
+    checked: 2026-12-28
+    summary: "This roundtable discussion with guest speaker and founder Dr."
+
+
 # Where to look for new listings. The events page shows this list as Resources,
 # and the weekly review links it. Every Monday morning the event finder (find_events.py)
 # reads each source that has a `calendar` (an iCal address) or a `reader` (one

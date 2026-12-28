@@ -2,9 +2,6 @@
 # deleted from its pull request is not proposed again. Entries go a month after the event.
 
 seen:
-- url: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/joint-business-winter-school-from-research-to-use-case
-  date: '2026-11-23'
-  title: 'NeurotechEU Winter School: From Research to Use Case'
 - url: https://www.digitalhub.de/en/eventkalender-intern/startup-x-community-breakfast-5
   date: '2026-12-02'
   title: Startup X Community Breakfast
@@ -56,3 +53,6 @@ seen:
 - url: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/start-up-spring-school-2027
   date: '2027-03-08'
   title: Start-Up Spring School 2027
+- url: https://www.uni-bonn.de/en/research-and-teaching/transfer/transfer-center-enacom/events/start-ups-in-clinical-translation
+  date: '2027-02-03'
+  title: Start-ups in Clinical Translation
