@@ -201,7 +201,8 @@ Four things run on their own, timed around Ludwig's Monday 14:00 post in the clu
 
 - **Every night** the site rebuilds, and every build compares the dates with today in Bonn, so
   past events disappear by themselves. You never need to delete an event on the day it ends.
-- **Every Monday at 09:00 UTC** (10:00 in Bonn in winter, 11:00 in summer) the **Find events** workflow runs `find_events.py`. It reads the
+- **Every Sunday morning** the **Find events** workflow runs `find_events.py`. GitHub can start it
+  up to 21 hours late, so Sunday leaves time to review before the post. It reads the
   organisers' own calendars and event pages (each source under `sources:` with a `calendar` or a
   `reader`), leaves out what is already listed, already proposed, over, off-topic, outside Bonn or
   not open to students, and opens or updates one pull request, *New events to review*, that adds
@@ -211,10 +212,10 @@ Four things run on their own, timed around Ludwig's Monday 14:00 post in the clu
   checked more than a week ago (recheck it), regular meetings not checked for three months,
   announced dates that have all passed, and fields still marked `~`.
 - **Every Monday at 11:00 UTC** (12:00 or 13:00 in Bonn) the site rebuilds once more, so the
-  [events feed](#the-events-feed) holds what was merged that morning. Ludwig then posts the
+  [events feed](#the-events-feed) holds what was merged by then. Ludwig then posts the
   events not yet announced; merge the pull request before then to have its events in the post.
 
-**Reviewing the Monday pull request** takes a few minutes. Open each proposed event's page, then
+**Reviewing the weekly pull request** takes a few minutes. Open each proposed event's page, then
 in `guide/events.yml`:
 
 - rewrite the `summary` as one plain English sentence (the finder copies the first usable sentence
@@ -239,12 +240,12 @@ its calendar export; the weekly review's source list is the reminder to look at 
 Suggestions from students arrive as issues through the *Suggest an event* form. Check them against
 the organiser's page like any other entry.
 
-The Monday pull request needs one setting, once: *Allow GitHub Actions to create and approve pull
+The weekly pull request needs one setting, once: *Allow GitHub Actions to create and approve pull
 requests*, under *Settings → Actions → General → Workflow permissions*. The repository's box is
 greyed out until an organisation owner ticks the same box in the organisation's settings; then
 tick it here too. The default token can stay read-only. GitHub also pauses
 scheduled workflows in a repository with no activity for 60 days; if the nightly rebuild or a
-Monday workflow stops, re-enable it under *Actions*.
+weekly workflow stops, re-enable it under *Actions*.
 
 ### The events feed
 
@@ -296,7 +297,7 @@ search view, and fails on a broken citation, a malformed guide file or a page mi
 crawls the built site and fails on any internal link or anchor that does not resolve.
 
 The events list keeps itself current: every build hides events that have ended (compared with
-today in Bonn), and the deploy workflow rebuilds every night. Every Monday morning, `find_events.py` reads
+today in Bonn), and the deploy workflow rebuilds every night. Every Sunday morning, `find_events.py` reads
 the organisers' own calendars and opens a pull request with the new events for someone to review
 and merge, and right after it a workflow opens an issue with what to delete, recheck or fill in.
 Run them yourself with `python3 find_events.py` (shows what it would propose) and
