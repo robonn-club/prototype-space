@@ -1,6 +1,6 @@
 name: Find events
 
-# Every Monday morning: read the organisers' own calendars and event pages (the sources
+# Every Sunday morning: read the organisers' own calendars and event pages (the sources
 # with a `calendar` or `reader` in guide/events.yml), and open or update one pull
 # request that adds the new events. Nothing reaches the site until someone has
 # reviewed and merged it. Proposals deleted in review are remembered in
@@ -13,9 +13,9 @@ name: Find events
 # permissions below are all this workflow needs.
 on:
   schedule:
-    # Mondays, 09:00 UTC (10:00 in Bonn in winter, 11:00 in summer): the pull request
-    # arrives in time to merge before Ludwig posts the new events in Discord at 14:00.
-    - cron: "0 9 * * 1"
+    # Sundays, 06:23 UTC. Ludwig posts the new events in Discord on Mondays at 14:00, and
+    # GitHub starts scheduled runs up to 21 hours late, so a Monday run came after the post.
+    - cron: "23 6 * * 0"
   workflow_dispatch:
 
 permissions:

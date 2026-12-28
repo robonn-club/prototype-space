@@ -24,8 +24,10 @@ jobs:
         with:
           # 403 and 429 are bot-blocking and rate limiting, and 202 is the
           # challenge some firewalls answer datacenter IPs with (deutschlandticket.de
-          # does); none of them is a dead page, so accepting them keeps the issue
-          # about links that genuinely broke.
+          # does). 503 is what bonn.de answers GitHub's servers with, and 406 is
+          # dpma.de refusing the checker. Slow servers time out on a different page
+          # each week. None of them is a dead page, so accepting them keeps the
+          # issue about links that genuinely broke.
           # The resources live in docs/ and the guide in guide/; both are checked.
           # Links between the markdown files are checked by the site build, so
           # only web links are tested here.
@@ -35,7 +37,8 @@ jobs:
             --scheme http
             --max-retries 2
             --timeout 20
-            --accept 200,202,206,403,429
+            --accept 200,202,206,403,406,429,503
+            --accept-timeouts
             "./*.md" "./docs/*.md" "./guide/**/*.md" "./guide/*.yml"
           fail: false
 

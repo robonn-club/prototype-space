@@ -5,7 +5,7 @@
 # sources: twice while this list was first researched they gave a wrong date.
 #
 # You do not need to delete past events: build.py hides a dated event the day
-# after it ends (Bonn time), and the site rebuilds every night. Every Monday morning the
+# after it ends (Bonn time), and the site rebuilds every night. Every Sunday morning the
 # event finder (find_events.py) proposes new listings from the organisers' own
 # calendars in a pull request, and the events review (`python3 build.py --events`)
 # lists what to delete, recheck or fill in. CONTRIBUTING.md, "Adding an event",
@@ -141,11 +141,11 @@ events:
     time: "18:00–21:30"
     place: MakerSpace Bonn
     cost: Free ticket
-    who: MakerSpace members
+    who: MakerSpace members only, up to 8
     language: not stated (page in German)
     register: https://tickets.makerspacebonn.de/msb/cnc-0402/
     source: https://tickets.makerspacebonn.de/msb/cnc-0402/
-    checked: 2026-12-21
+    checked: 2026-12-28
     summary: Pick cutters, set speed and feed, and mill a small example. Afterwards you may use the Yeti CNC router yourself.
 
   - title: Start-Up Spring School 2027
@@ -155,7 +155,7 @@ events:
     region: bonn
     date: 2027-03-08
     end: 2027-03-12
-    time: ~
+    time: not stated
     place: Transfer Center enaCom and DIGITALHUB.DE CITYHUB, Bonn
     cost: Free
     who: Students, researchers, staff and alumni of Uni Bonn and H-BRS
@@ -172,15 +172,15 @@ events:
     topics: [making]
     format: open house
     region: bonn
-    recurring: Usually once a week, 18:00–21:00, on a day that varies
-    next: [2026-12-22]
+    recurring: Tuesdays, 18:00–21:00
+    next: [2027-01-05, 2027-01-12, 2027-01-19, 2027-01-26, 2027-02-02]
     place: MakerSpace Bonn
-    cost: Free tour
+    cost: Free
     who: Anyone interested, guests and members
     language: not stated (site in German)
-    register: No registration needed; check the calendar on the day
-    source: https://www.makerspacebonn.de/index.php/der-verein/uns-kennenlernen
-    checked: 2026-12-09
+    register: No registration needed
+    source: https://makerspacebonn.de/events
+    checked: 2026-12-28
     summary: A free tour of the 3D printers, laser cutters, CNC and metal shop, and the way in to membership.
 
   - title: Gründungsstammtisch (founders' meetup)
@@ -367,7 +367,7 @@ events:
     summary: The student contest for autonomous robots in real crop rows.
 
 # Where to look for new listings. The events page shows this list as Resources,
-# and the weekly review links it. Every Monday morning the event finder (find_events.py)
+# and the weekly review links it. Every Sunday morning the event finder (find_events.py)
 # reads each source that has a `calendar` (an iCal address) or a `reader` (one
 # of the page readers in find_events.py: hbrs, digitalhub; enacom also reads each
 # event's own page) and proposes what is new in a pull request. `organiser` is
@@ -393,7 +393,7 @@ sources:
     note: meetups and pitch nights at the main station
     reader: digitalhub
   - name: MakerSpace Bonn e.V.
-    url: https://www.makerspacebonn.de/
+    url: https://makerspacebonn.de/events
     note: news posts announce workshops; the calendar shows open evenings
     calendar: https://tickets.makerspacebonn.de/msb/events/ical/?locale=de
   - name: Datenburg e.V.
